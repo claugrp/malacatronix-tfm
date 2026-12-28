@@ -13,7 +13,7 @@ Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atenci
 | Fase | Contenido | Estado |
 |---|---|---|
 | 1 | Requisitos, tienda ficticia, base de conocimiento ES/EN, bibliografía | Completada |
-| 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | En curso: intenciones completado; urgencia pendiente |
+| 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | Completada |
 | 3 | Entrenamiento y comparación de clasificadores | Pendiente |
 | 4 | RAG, backend (FastAPI), base de datos e interfaz web | Pendiente |
 | 5 | Evaluación técnica y pruebas con usuarios | Pendiente |
@@ -26,14 +26,17 @@ data/
   catalogo/          Catálogo en CSV, fuente de verdad (un archivo por idioma)
   corpus/            Corpus de intenciones ES/EN y su división (ver data/corpus/README.md)
   kb/es/, kb/en/     Base de conocimiento para el RAG (Markdown)
+  urgencia/          Corpus de urgencia ES/EN y su división (ver data/urgencia/README.md)
 docs/
   bibliografia.md    Bibliografía en APA 7, organizada por apartados
+  revision/          Hojas de revisión manual (traducción y urgencia)
 scripts/
   generar_catalogo.py       Genera el catálogo en Markdown desde el CSV
   preparar_corpus.py        Filtra, deduplica y muestrea Bitext; rellena marcadores
   ensamblar_traduccion.py   Valida los lotes de traducción y genera el corpus en español
   dividir_corpus.py         División train/val/test estratificada y por grupos
   verificar_traduccion.py   Comprueba que ES y EN tienen las mismas secciones y cifras
+  preparar_urgencia.py      Valida el corpus de urgencia y lo divide en train/val/test
 ```
 
 ## Uso de los scripts
@@ -52,7 +55,7 @@ python scripts/verificar_traduccion.py
 ## Licencias
 
 - **Código** (`scripts/` y futuros módulos): MIT. Ver `LICENSE`.
-- **Base de conocimiento y catálogo** (`data/kb/`, `data/catalogo/`): contenido original del autor, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Base de conocimiento, catálogo y corpus de urgencia** (`data/kb/`, `data/catalogo/`, `data/urgencia/`): contenido original del autor, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Corpus de entrenamiento** (fase 2): derivado del [Bitext Customer Support LLM Chatbot Training Dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset), se publicará bajo la misma licencia, [CDLA-Sharing-1.0](https://cdla.dev/sharing-1-0/), con atribución a Bitext e indicando las modificaciones.
 
 ## Autor

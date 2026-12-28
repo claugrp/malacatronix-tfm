@@ -1,0 +1,153 @@
+id,idioma,texto,intencion,urgencia
+ug-0000,es,¿Se puede cancelar un pedido después de pagarlo o ya no hay marcha atrás?,cancel_order,baja
+ug-0000,en,"Can you cancel an order after paying for it, or is there no going back?",cancel_order,baja
+ug-0004,es,¿Cancelar un pedido tiene algún coste?,cancel_order,baja
+ug-0004,en,Is there any charge for cancelling an order?,cancel_order,baja
+ug-0014,es,"Necesito cancelar el pedido MX193485. Sigue en preparación, ¿verdad?",cancel_order,media
+ug-0014,en,"I need to cancel order MX193485. It's still being prepared, right?",cancel_order,media
+ug-0018,es,"Cancelad el pedido MX487726, he cambiado de idea con el portátil.",cancel_order,media
+ug-0018,en,"Cancel order MX487726, I've changed my mind about the laptop.",cancel_order,media
+ug-0026,es,"Cancelad el pedido MX372215, me habéis cobrado 1.299 € dos veces por el mismo pedido.",cancel_order,alta
+ug-0026,en,"Cancel order MX372215, you've charged me €1,299 twice for the same order.",cancel_order,alta
+ug-0033,es,Es la tercera vez que escribo: cancelad el pedido MX740265. Me lo habéis cobrado y sigue sin cancelarse. Estoy hartísimo.,cancel_order,alta
+ug-0033,en,This is the third time I'm writing: cancel order MX740265. You've charged me and it still isn't cancelled. I'm absolutely fed up.,cancel_order,alta
+ug-0037,es,"Una pregunta: si quiero cambiar el color de algo después de comprar, ¿cómo funciona?",change_order,baja
+ug-0037,en,"A question: if I want to change the colour of something after buying, how does it work?",change_order,baja
+ug-0045,es,"Si me olvido de algo, ¿es mejor hacer otro pedido o modificar el que tengo?",change_order,baja
+ug-0045,en,"If I forget something, is it better to place another order or change the one I have?",change_order,baja
+ug-0047,es,En el pedido MX149920 me he equivocado de producto: quiero el disco SSD de 1 TB y no el que puse.,change_order,media
+ug-0047,en,"I got the wrong product in order MX149920: I want the 1 TB SSD, not the one I chose.",change_order,media
+ug-0050,es,En el pedido MX861233 he puesto dos fundas y solo quería una.,change_order,media
+ug-0050,en,In order MX861233 I put two cases and I only wanted one.,change_order,media
+ug-0061,es,"Me habéis cobrado 1.599 € en el pedido MX570216 al modificarlo, cuando el cambio era a un producto más barato. Revisadlo ya.",change_order,alta
+ug-0061,en,"You've charged me €1,599 on order MX570216 when I changed it, and the change was to a cheaper product. Look into it now.",change_order,alta
+ug-0063,es,Es un regalo de cumpleaños para el sábado: en el pedido MX693510 tengo que cambiar el producto y no me deja. ¡Ayuda!,change_order,alta
+ug-0063,en,It's a birthday present for Saturday: I have to change the product in order MX693510 and it won't let me. Help!,change_order,alta
+ug-0081,es,¿Dónde se cambia la dirección guardada en la app?,change_shipping_address,baja
+ug-0081,en,Where do you change the saved address in the app?,change_shipping_address,baja
+ug-0089,es,"Cambiad la dirección del pedido MX698140 a la de mi oficina, por favor, que en casa no habrá nadie esa semana.",change_shipping_address,media
+ug-0089,en,"Change the address for order MX698140 to my office, please, nobody will be home that week.",change_shipping_address,media
+ug-0093,es,"Necesito cambiar la dirección del pedido MX583026, me voy de vacaciones esa semana.",change_shipping_address,media
+ug-0093,en,"I need to change the address on order MX583026, I'm going on holiday that week.",change_shipping_address,media
+ug-0096,es,El pedido MX502774 sale hoy hacia mi antigua casa y ya no vivo allí. Cambiad la dirección YA.,change_shipping_address,alta
+ug-0096,en,Order MX502774 leaves today for my old house and I don't live there any more. Change the address NOW.,change_shipping_address,alta
+ug-0117,es,¿Guardáis los datos de mi tarjeta?,check_payment_methods,baja
+ug-0117,en,Do you store my card details?,check_payment_methods,baja
+ug-0120,es,¿La financiación tiene intereses?,check_payment_methods,baja
+ug-0120,en,Does the financing have interest?,check_payment_methods,baja
+ug-0127,es,"Tengo la cuenta en un banco inglés, ¿me cobrarán comisión si pago con mi tarjeta?",check_payment_methods,media
+ug-0127,en,"My account is with a British bank, will I be charged a fee if I pay with my card?",check_payment_methods,media
+ug-0135,es,"He pedido la financiación y me la han denegado, ¿qué otras opciones tengo para pagar?",check_payment_methods,media
+ug-0135,en,"I applied for financing and it was turned down, what other options do I have to pay?",check_payment_methods,media
+ug-0136,es,Tengo que pagar hoy antes de las 14:00 para que salga el pedido y no me acepta ninguna tarjeta. ¿Qué otra forma de pago hay?,check_payment_methods,alta
+ug-0136,en,I have to pay today before 14:00 for the order to go out and it won't accept any card. What other way is there to pay?,check_payment_methods,alta
+ug-0153,es,"Desde Canarias, ¿quién paga la devolución?",check_refund_policy,baja
+ug-0153,en,"From the Canaries, who pays for the return?",check_refund_policy,baja
+ug-0154,es,¿Puedo devolver algo sin el embalaje original?,check_refund_policy,baja
+ug-0154,en,Can I return something without the original packaging?,check_refund_policy,baja
+ug-0155,es,¿Qué diferencia hay entre el desistimiento y la devolución comercial?,check_refund_policy,baja
+ug-0155,en,What's the difference between the cooling-off period and the commercial return?,check_refund_policy,baja
+ug-0162,es,"Abrí la caja de la tele para probarla y no me gusta, ¿me cobráis algo por devolverla?",check_refund_policy,media
+ug-0162,en,"I opened the TV box to try it and I don't like it, do you charge anything to return it?",check_refund_policy,media
+ug-0167,es,¿Me devolveréis todo el dinero si el portátil tiene arañazos de usarlo?,check_refund_policy,media
+ug-0167,en,Will you refund all my money if the laptop has scratches from use?,check_refund_policy,media
+ug-0177,es,"Hoy cumplo 30 días con los auriculares y quiero devolverlos, ¿llego a tiempo si los envío hoy?",check_refund_policy,alta
+ug-0177,en,"Today is my 30th day with the headphones and I want to return them, am I in time if I send them today?",check_refund_policy,alta
+ug-0182,es,¿Cuánto tardáis en responder una queja?,complaint,baja
+ug-0182,en,How long do you take to reply to a complaint?,complaint,baja
+ug-0191,es,"Me cobrasteis 4,95 € por la recogida y nadie me avisó antes.",complaint,media
+ug-0191,en,You charged me €4.95 for the collection and nobody told me beforehand.,complaint,media
+ug-0192,es,"El embalaje del pedido MX562701 llegó muy dañado, aunque el producto está bien.",complaint,media
+ug-0192,en,"The packaging on order MX562701 arrived badly damaged, although the product is fine.",complaint,media
+ug-0203,es,Habéis enviado mis datos personales a otro cliente en una factura. Quiero presentar una reclamación formal.,complaint,alta
+ug-0203,en,You've sent my personal details to another customer on an invoice. I want to file a formal complaint.,complaint,alta
+ug-0208,es,Me negáis la garantía de un portátil de 8 meses. Exijo la hoja de reclamaciones.,complaint,alta
+ug-0208,en,You're refusing the guarantee on an 8-month-old laptop. I demand the complaints form.,complaint,alta
+ug-0216,es,¿A qué hora atienden los agentes?,contact_human_agent,baja
+ug-0216,en,What time are agents available?,contact_human_agent,baja
+ug-0225,es,Quiero que me llame una persona por lo de la garantía.,contact_human_agent,media
+ug-0225,en,I want a person to call me about the guarantee.,contact_human_agent,media
+ug-0232,es,"Hola, quiero hablar con un humano, por favor.",contact_human_agent,media
+ug-0232,en,"Hi, I want to talk to a human, please.",contact_human_agent,media
+ug-0237,es,"No quiero un bot, mi pedido se ha perdido y necesito hablar hoy con una persona.",contact_human_agent,alta
+ug-0237,en,"I don't want a bot, my order has been lost and I need to speak to a person today.",contact_human_agent,alta
+ug-0245,es,Necesito hablar hoy con alguien: el móvil que me vendisteis se ha recalentado y ha quemado la mesa.,contact_human_agent,alta
+ug-0245,en,I need to speak to someone today: the phone you sold me overheated and burnt the table.,contact_human_agent,alta
+ug-0254,es,¿Cuánto cuesta el envío exprés?,delivery_options,baja
+ug-0254,en,How much is express delivery?,delivery_options,baja
+ug-0258,es,¿El envío a Baleares tiene coste?,delivery_options,baja
+ug-0258,en,Is there a charge for delivery to the Balearics?,delivery_options,baja
+ug-0265,es,¿Cuánto cuesta enviar una silla gaming a Granada?,delivery_options,baja
+ug-0265,en,How much does it cost to send a gaming chair to Granada?,delivery_options,baja
+ug-0272,es,"Mi pedido supera los 49 € pero me cobra el envío, ¿por qué?",delivery_options,media
+ug-0272,en,"My order is over €49 but it's charging me for delivery, why?",delivery_options,media
+ug-0276,es,"Quiero regalar unos auriculares y que lleguen a casa de mi hermana en Bilbao, ¿cómo lo hago?",delivery_options,media
+ug-0276,en,"I want to give some headphones as a gift and have them delivered to my sister's in Bilbao, how do I do that?",delivery_options,media
+ug-0280,es,"Necesito el portátil mañana para un examen, ¿qué envío llega antes a Sevilla si pido ahora?",delivery_options,alta
+ug-0280,en,"I need the laptop tomorrow for an exam, which delivery reaches Seville fastest if I order now?",delivery_options,alta
+ug-0296,es,¿Cuánto tiempo tarda el envío exprés?,delivery_period,baja
+ug-0296,en,How long does express delivery take?,delivery_period,baja
+ug-0301,es,¿Los productos reacondicionados tardan lo mismo?,delivery_period,baja
+ug-0301,en,Do refurbished products take the same time?,delivery_period,baja
+ug-0302,es,¿Cuánto se tarda en recibir el código de una tarjeta regalo?,delivery_period,baja
+ug-0302,en,How long does it take to receive a gift card code?,delivery_period,baja
+ug-0304,es,"Hice el pedido MX493267 el lunes, ¿cuándo debería llegar a Murcia?",delivery_period,media
+ug-0304,en,"I placed order MX493267 on Monday, when should it reach Murcia?",delivery_period,media
+ug-0308,es,"Pedí una tele de 55 (pedido MX147389) hace 5 días, ¿cuándo me llamará el transportista?",delivery_period,media
+ug-0308,en,"I ordered a 55"" TV (order MX147389) 5 days ago, when will the courier call me?",delivery_period,media
+ug-0316,es,El pedido MX720581 tenía que haber llegado hace 10 días laborables y no sé nada. Necesito una solución hoy.,delivery_period,alta
+ug-0316,en,Order MX720581 should have arrived 10 working days ago and I've heard nothing. I need a solution today.,delivery_period,alta
+ug-0329,es,"Si compro como invitado, ¿cómo consigo la factura?",get_invoice,baja
+ug-0329,en,"If I buy as a guest, how do I get the invoice?",get_invoice,baja
+ug-0337,es,No me ha llegado la factura del pedido MX692108 en el correo del envío.,get_invoice,media
+ug-0337,en,The invoice for order MX692108 didn't come with the dispatch email.,get_invoice,media
+ug-0347,es,quiero la factura del pedido MX917246 pero no se donde esta,get_invoice,media
+ug-0347,en,i want the invoice for order MX917246 but i don't know where it is,get_invoice,media
+ug-0350,es,"La factura del pedido MX783640 dice 1.599 € y me cobrasteis 1.299 €. Hacienda me va a pedir explicaciones, necesito corregirla ya.",get_invoice,alta
+ug-0350,en,"The invoice for order MX783640 says €1,599 and you charged me €1,299. The tax office will ask me for explanations, I need it corrected now.",get_invoice,alta
+ug-0359,es,La factura del pedido MX347216 se ha emitido a nombre de otra empresa y la tengo que entregar hoy.,get_invoice,alta
+ug-0359,en,The invoice for order MX347216 has been issued to another company and I have to hand it in today.,get_invoice,alta
+ug-0369,es,"Si devuelvo un producto financiado, ¿cómo me devolvéis el dinero?",get_refund,baja
+ug-0369,en,"If I return a financed product, how do you give me the money back?",get_refund,baja
+ug-0371,es,Cancelé el pedido MX406279 y quiero el reembolso.,get_refund,media
+ug-0371,en,I cancelled order MX406279 and want the refund.,get_refund,media
+ug-0383,es,quiero mi dinero del pedido MX708124 que no me gusta lo que he comprado,get_refund,media
+ug-0383,en,i want my money for order MX708124 i don't like what i bought,get_refund,media
+ug-0384,es,"Me habéis cobrado dos veces el pedido MX491527, 1.299 € cada vez. Quiero el reembolso inmediato.",get_refund,alta
+ug-0384,en,"You've charged me twice for order MX491527, €1,299 each time. I want an immediate refund.",get_refund,alta
+ug-0388,es,"Necesito hoy el reembolso del pedido MX152679, me he quedado sin dinero para pagar el alquiler.",get_refund,alta
+ug-0388,en,"I need the refund for order MX152679 today, I've been left with no money to pay the rent.",get_refund,alta
+ug-0399,es,¿Por qué el banco me pide confirmar los pagos en la app?,payment_issue,baja
+ug-0399,en,Why does my bank ask me to confirm payments in the app?,payment_issue,baja
+ug-0403,es,"Me sale ""pago rechazado"" con mi tarjeta, pero tengo saldo.",payment_issue,media
+ug-0403,en,"It says ""payment declined"" on my card, but I have money in the account.",payment_issue,media
+ug-0412,es,"La tarjeta de empresa me da error al pagar, ¿podéis revisarlo?",payment_issue,media
+ug-0412,en,"The company card gives me an error when paying, can you check it?",payment_issue,media
+ug-0416,es,He pagado tres veces porque la web daba error y tengo los tres cargos en la cuenta. Son 1.047 €.,payment_issue,alta
+ug-0416,en,"I paid three times because the website kept giving an error and I have all three charges on my account. It's €1,047.",payment_issue,alta
+ug-0420,es,"Pagué la tele por transferencia y decís que no os ha llegado, pero el banco dice que sí. Son 799 €.",payment_issue,alta
+ug-0420,en,"I paid for the TV by transfer and you say it hasn't reached you, but the bank says it has. It's €799.",payment_issue,alta
+ug-0423,es,La retención de 1.299 € sigue en mi cuenta después de 12 días y necesito ese dinero.,payment_issue,alta
+ug-0423,en,"The €1,299 hold is still on my account after 12 days and I need that money.",payment_issue,alta
+ug-0435,es,"¿Qué significa que el pedido esté ""en preparación""?",track_order,baja
+ug-0435,en,"What does it mean when the order is ""being prepared""?",track_order,baja
+ug-0436,es,¿Me avisáis cuando salga el pedido?,track_order,baja
+ug-0436,en,Will you let me know when the order goes out?,track_order,baja
+ug-0448,es,El pedido MX679420 pone entregado pero no me ha llegado. Voy a preguntar a los vecinos por si acaso.,track_order,media
+ug-0448,en,Order MX679420 says delivered but it hasn't reached me. I'll ask the neighbours just in case.,track_order,media
+ug-0449,es,"Quiero saber cuándo llega el pedido MX421587, tengo que organizarme.",track_order,media
+ug-0449,en,"I want to know when order MX421587 arrives, I need to plan.",track_order,media
+ug-0466,es,El transportista dice que mi pedido MX573640 lo tenéis vosotros y vosotros que lo tiene él. Quiero una solución hoy.,track_order,alta
+ug-0466,en,The courier says you have my order MX573640 and you say the courier has it. I want a solution today.,track_order,alta
+ug-0467,es,"Me ha llegado un SMS para pagar 2 € y liberar mi pedido MX298364, ¿es vuestro? Ya he metido la tarjeta.",track_order,alta
+ug-0467,en,"I've got a text asking me to pay €2 to release my order MX298364, is it yours? I've already entered my card.",track_order,alta
+ug-0468,es,¿Cuánto tarda en llegar un reembolso a la tarjeta?,track_refund,baja
+ug-0468,en,How long does a refund take to reach the card?,track_refund,baja
+ug-0478,es,"Devolví los auriculares del pedido MX705329 la semana pasada, ¿cuándo me devolvéis el dinero?",track_refund,media
+ug-0478,en,"I returned the headphones from order MX705329 last week, when will you give me my money back?",track_refund,media
+ug-0482,es,¿Cuándo me llega el reembolso del pedido cancelado MX547291?,track_refund,media
+ug-0482,en,When will I get the refund for cancelled order MX547291?,track_refund,media
+ug-0501,es,Me dijisteis que el reembolso tardaba de 3 a 5 días y ya van 20. Quiero hablar con alguien hoy mismo.,track_refund,alta
+ug-0501,en,You told me the refund took 3 to 5 days and it's been 20. I want to speak to someone today.,track_refund,alta
+ug-0503,es,"Se suponía que me devolvíais 1.426 € y me habéis devuelto 14,26 €. Arregladlo ya.",track_refund,alta
+ug-0503,en,"You were supposed to refund me €1,426 and you've refunded €14.26. Fix it now.",track_refund,alta

@@ -1,0 +1,153 @@
+id,idioma,texto,intencion,urgencia
+ug-0006,es,¿Cuánto tiempo tengo para cancelar un pedido antes de que salga del almacén?,cancel_order,baja
+ug-0006,en,How long do I have to cancel an order before it leaves the warehouse?,cancel_order,baja
+ug-0019,es,"Pedí la silla gaming (pedido MX639012) pero no me cabe en el cuarto, quiero cancelarla antes de que la envíen.",cancel_order,media
+ug-0019,en,"I ordered the gaming chair (order MX639012) but it won't fit in the room, I want to cancel it before it ships.",cancel_order,media
+ug-0023,es,"Por favor cancelad MX129754, compré la tele de 65 y la quiero de 55.",cancel_order,media
+ug-0023,en,"Please cancel MX129754, I bought the 65"" TV and I want the 55"".",cancel_order,media
+ug-0034,es,"cancelad el puto pedido MX325578 de una vez, llevo una semana esperando a que lo anuléis",cancel_order,alta
+ug-0034,en,"cancel the bloody order MX325578 already, I've been waiting a week for you to cancel it",cancel_order,alta
+ug-0035,es,"Pedí por error 10 unidades en vez de 1 en el pedido MX981427, más de 3.000 €. Cancelad antes de que se envíe, por favor.",cancel_order,alta
+ug-0035,en,"I ordered 10 units instead of 1 by mistake in order MX981427, over €3,000. Cancel it before it ships, please.",cancel_order,alta
+ug-0044,es,¿Puedo juntar dos pedidos en uno para pagar un solo envío?,change_order,baja
+ug-0044,en,Can I merge two orders into one to pay a single delivery charge?,change_order,baja
+ug-0058,es,¿Podéis cambiar la cantidad del pedido MX429973? Puse 3 cables y quería 2.,change_order,media
+ug-0058,en,Can you change the quantity on order MX429973? I put 3 cables and wanted 2.,change_order,media
+ug-0059,es,quiero cambiar un articulo del pedido MX685430 pero la web me da error,change_order,media
+ug-0059,en,i want to change an item in order MX685430 but the website gives me an error,change_order,media
+ug-0060,es,"El pedido MX331908 sale hoy y lleva el modelo equivocado, cambiadlo antes de que lo envíen, por favor.",change_order,alta
+ug-0060,en,"Order MX331908 ships today with the wrong model, change it before it goes out, please.",change_order,alta
+ug-0067,es,He cambiado el pedido MX506889 y me lo han cobrado como si fueran 2 unidades. Quiero que me lo solucionéis inmediatamente.,change_order,alta
+ug-0067,en,I changed order MX506889 and you've charged me as if it were 2 units. I want it sorted immediately.,change_order,alta
+ug-0072,es,¿Puedo tener varias direcciones guardadas en mi cuenta?,change_shipping_address,baja
+ug-0072,en,Can I have several addresses saved in my account?,change_shipping_address,baja
+ug-0074,es,¿Se puede enviar un pedido a la dirección del trabajo?,change_shipping_address,baja
+ug-0074,en,Can an order be sent to my work address?,change_shipping_address,baja
+ug-0088,es,"En el pedido MX475027 falta el número de la calle, ¿lo podéis añadir?",change_shipping_address,media
+ug-0088,en,"The street number is missing on order MX475027, can you add it?",change_shipping_address,media
+ug-0090,es,"No me deja cambiar la dirección del pedido MX310985 en la app, ¿lo podéis hacer vosotros?",change_shipping_address,media
+ug-0090,en,"The app won't let me change the address on order MX310985, can you do it?",change_shipping_address,media
+ug-0102,es,"El pedido MX855601, de 1.499 €, va a ir a una dirección donde no hay nadie y me da miedo que lo roben. Cambiadla ya.",change_shipping_address,alta
+ug-0102,en,"Order MX855601, worth €1,499, is going to an address where nobody's in and I'm worried it'll be stolen. Change it now.",change_shipping_address,alta
+ug-0104,es,¡Ayuda! He visto que el pedido MX921583 tiene una dirección de Madrid que no es mía y que yo no puse.,change_shipping_address,alta
+ug-0104,en,Help! I've seen that order MX921583 has a Madrid address that isn't mine and that I didn't enter.,change_shipping_address,alta
+ug-0108,es,¿Aceptáis PayPal?,check_payment_methods,baja
+ug-0108,en,Do you accept PayPal?,check_payment_methods,baja
+ug-0112,es,¿Puedo pagar a plazos?,check_payment_methods,baja
+ug-0112,en,Can I pay in instalments?,check_payment_methods,baja
+ug-0114,es,"Hola, ¿se puede pagar con transferencia bancaria?",check_payment_methods,baja
+ug-0114,en,"Hi, can I pay by bank transfer?",check_payment_methods,baja
+ug-0130,es,No me aparece la opción de financiar y el carrito pasa de 150 €.,check_payment_methods,media
+ug-0130,en,The financing option doesn't appear and my basket is over €150.,check_payment_methods,media
+ug-0134,es,"Estoy en Canarias, ¿el pago es igual o hay que pagar algo más al recibirlo?",check_payment_methods,media
+ug-0134,en,"I'm in the Canary Islands, is payment the same or do I have to pay something extra on delivery?",check_payment_methods,media
+ug-0138,es,Me ha llegado un correo vuestro pidiendo que pague por transferencia a otro número de cuenta. ¿Es real? Ya he pagado 649 €.,check_payment_methods,alta
+ug-0138,en,I've got an email from you asking me to pay by transfer to a different account number. Is it real? I've already paid €649.,check_payment_methods,alta
+ug-0150,es,"Si devuelvo un producto, ¿se devuelven los gastos de envío?",check_refund_policy,baja
+ug-0150,en,"If I return a product, is the delivery charge refunded?",check_refund_policy,baja
+ug-0152,es,¿Los productos reacondicionados se pueden devolver igual que los nuevos?,check_refund_policy,baja
+ug-0152,en,Can refurbished products be returned the same as new ones?,check_refund_policy,baja
+ug-0165,es,"Pagué el envío exprés del pedido MX581236 y quiero devolverlo, ¿me devolvéis el envío?",check_refund_policy,media
+ug-0165,en,"I paid for express delivery on order MX581236 and want to return it, do you refund the delivery?",check_refund_policy,media
+ug-0166,es,"Compré un móvil reacondicionado y tiene más marcas de las que decía la ficha, ¿puedo devolverlo?",check_refund_policy,media
+ug-0166,en,"I bought a refurbished phone and it has more marks than the listing said, can I return it?",check_refund_policy,media
+ug-0172,es,Hoy es el último de los 14 días para devolver el portátil del pedido MX624179 y la web no me deja. ¿Qué hago?,check_refund_policy,alta
+ug-0172,en,Today is the last of the 14 days to return the laptop from order MX624179 and the website won't let me. What do I do?,check_refund_policy,alta
+ug-0180,es,¿Dónde se ponen las reclamaciones?,complaint,baja
+ug-0180,en,Where do you make complaints?,complaint,baja
+ug-0190,es,"Tardaron 5 días en contestar a mi correo, me parece demasiado.",complaint,media
+ug-0190,en,"It took 5 days to answer my email, I think that's too long.",complaint,media
+ug-0197,es,"Quiero dejar una reclamación formal por el retraso del pedido MX408372, aunque ya me ha llegado.",complaint,media
+ug-0197,en,"I want to file a formal complaint about the delay on order MX408372, even though it has arrived now.",complaint,media
+ug-0205,es,Es la quinta vez que escribo y nadie me responde. Quiero una reclamación por escrito hoy mismo.,complaint,alta
+ug-0205,en,This is the fifth time I've written and nobody replies. I want a complaint in writing today.,complaint,alta
+ug-0209,es,Me han cobrado 150 € de aduana que nadie me explicó. Esto es una estafa y voy a reclamar.,complaint,alta
+ug-0209,en,I've been charged €150 in customs that nobody explained. This is a scam and I'm going to complain.,complaint,alta
+ug-0212,es,He recibido el producto equivocado dos veces seguidas. Quiero presentar una queja oficial hoy.,complaint,alta
+ug-0212,en,I've received the wrong product twice in a row. I want to file an official complaint today.,complaint,alta
+ug-0221,es,Cuando tengáis un rato me gustaría hablar con alguien sobre una duda de portátiles.,contact_human_agent,baja
+ug-0221,en,When you have a moment I'd like to talk to someone about a question on laptops.,contact_human_agent,baja
+ug-0224,es,"No entiendo tu respuesta, quiero hablar con alguien.",contact_human_agent,media
+ug-0224,en,"I don't understand your answer, I want to speak to someone.",contact_human_agent,media
+ug-0233,es,"Pásame con alguien que hable inglés, por favor.",contact_human_agent,media
+ug-0233,en,"Put me through to someone who speaks English, please.",contact_human_agent,media
+ug-0239,es,pásame con una persona de una puta vez,contact_human_agent,alta
+ug-0239,en,put me through to a person for god's sake,contact_human_agent,alta
+ug-0240,es,"Alguien ha entrado en mi cuenta y ha hecho pedidos, necesito hablar con alguien ya.",contact_human_agent,alta
+ug-0240,en,"Someone has got into my account and placed orders, I need to speak to someone now.",contact_human_agent,alta
+ug-0249,es,"Quiero hablar con alguien ya, el transportista ha entregado mi pedido a otra persona.",contact_human_agent,alta
+ug-0249,en,"I want to speak to someone now, the courier has delivered my order to someone else.",contact_human_agent,alta
+ug-0253,es,¿Enviáis fuera de España?,delivery_options,baja
+ug-0253,en,Do you ship outside Spain?,delivery_options,baja
+ug-0261,es,¿Qué transportista usáis?,delivery_options,baja
+ug-0261,en,Which courier do you use?,delivery_options,baja
+ug-0274,es,¿Podéis enviar a un punto de recogida en Palma? No suelo estar en casa.,delivery_options,media
+ug-0274,en,Can you send it to a pickup point in Palma? I'm not usually home.,delivery_options,media
+ug-0279,es,"El envío a Baleares me sale más caro de lo que pone en la web, ¿es correcto?",delivery_options,media
+ug-0279,en,"Delivery to the Balearics is coming out more expensive than it says on the website, is that right?",delivery_options,media
+ug-0287,es,"el envio exprés del pedido MX412870 era para hoy y nada, me lo prometisteis",delivery_options,alta
+ug-0287,en,"the express delivery for order MX412870 was due today and nothing, you promised me",delivery_options,alta
+ug-0290,es,¿Cuánto tardan los envíos a Canarias?,delivery_period,baja
+ug-0290,en,How long do deliveries to the Canary Islands take?,delivery_period,baja
+ug-0291,es,¿Los sábados cuentan como día laborable para la entrega?,delivery_period,baja
+ug-0291,en,Do Saturdays count as working days for delivery?,delivery_period,baja
+ug-0307,es,¿Cuándo me llega el pedido MX830562? Necesito saberlo para organizarme.,delivery_period,media
+ug-0307,en,When will order MX830562 arrive? I need to know to plan things.,delivery_period,media
+ug-0311,es,¿El pedido MX907226 llegará antes del fin de semana?,delivery_period,media
+ug-0311,en,Will order MX907226 arrive before the weekend?,delivery_period,media
+ug-0319,es,Pagué el exprés para tener hoy el portátil (pedido MX519348) y pone que llega en 4 días. Lo necesito ya para trabajar.,delivery_period,alta
+ug-0319,en,I paid for express to have the laptop today (order MX519348) and it says it arrives in 4 days. I need it now for work.,delivery_period,alta
+ug-0325,es,¿Las facturas llevan el IVA desglosado?,get_invoice,baja
+ug-0325,en,Do invoices show VAT separately?,get_invoice,baja
+ug-0328,es,¿Cuándo se genera la factura de un pedido?,get_invoice,baja
+ug-0328,en,When is the invoice for an order generated?,get_invoice,baja
+ug-0334,es,"Necesito la factura del pedido MX309482, no la encuentro en mi cuenta.",get_invoice,media
+ug-0334,en,"I need the invoice for order MX309482, I can't find it in my account.",get_invoice,media
+ug-0336,es,"La factura del pedido MX418257 tiene mal mi dirección, necesito que la corrijáis.",get_invoice,media
+ug-0336,en,"The invoice for order MX418257 has my address wrong, I need you to correct it.",get_invoice,media
+ug-0353,es,"Llevo dos semanas pidiendo la factura del pedido MX268149 con los datos de mi empresa y nadie responde. La necesito para el cierre del trimestre, que es mañana.",get_invoice,alta
+ug-0353,en,"I've been asking for two weeks for the invoice for order MX268149 with my company's details and nobody answers. I need it for the quarter close, which is tomorrow.",get_invoice,alta
+ug-0358,es,"Necesito la factura del pedido MX693805 para reclamar al seguro, que solo me da 48 horas.",get_invoice,alta
+ug-0358,en,"I need the invoice for order MX693805 to claim on the insurance, which only gives me 48 hours.",get_invoice,alta
+ug-0361,es,¿Puedo pedir el reembolso en vez de un cambio?,get_refund,baja
+ug-0361,en,Can I ask for a refund instead of an exchange?,get_refund,baja
+ug-0368,es,¿Se reembolsa el envío exprés?,get_refund,baja
+ug-0368,en,Is express delivery refunded?,get_refund,baja
+ug-0375,es,El ratón del pedido MX167083 me llegó con un arañazo y prefiero el reembolso a un cambio.,get_refund,media
+ug-0375,en,The mouse from order MX167083 arrived scratched and I'd rather have a refund than an exchange.,get_refund,media
+ug-0376,es,Quiero devolver el móvil reacondicionado del pedido MX634920 y que me reembolséis.,get_refund,media
+ug-0376,en,I want to return the refurbished phone from order MX634920 and get a refund.,get_refund,media
+ug-0386,es,No reconozco el cargo de 849 € del pedido MX703418. Devolvedme el dinero hoy.,get_refund,alta
+ug-0386,en,I don't recognise the €849 charge for order MX703418. Give me my money back today.,get_refund,alta
+ug-0401,es,¿Qué pasa si la transferencia llega tarde?,payment_issue,baja
+ug-0401,en,What happens if the transfer arrives late?,payment_issue,baja
+ug-0408,es,"Me aparece una retención de 349 € en el banco, pero el pedido no se hizo.",payment_issue,media
+ug-0408,en,"There's a €349 hold on my bank account, but the order didn't go through.",payment_issue,media
+ug-0413,es,"No puedo terminar el pago desde el móvil; desde el ordenador, sí.",payment_issue,media
+ug-0413,en,I can't finish paying on my phone; on the computer I can.,payment_issue,media
+ug-0430,es,Mi banco me ha bloqueado la tarjeta por un cargo sospechoso vuestro de 1.499 €.,payment_issue,alta
+ug-0430,en,"My bank has blocked my card because of a suspicious €1,499 charge from you.",payment_issue,alta
+ug-0431,es,Llevo una semana con un cargo duplicado y nadie de atención al cliente me responde.,payment_issue,alta
+ug-0431,en,I've had a duplicate charge for a week and nobody in customer service replies.,payment_issue,alta
+ug-0439,es,"Hola, ¿cómo va mi pedido MX413209? No tengo prisa, es solo curiosidad.",track_order,baja
+ug-0439,en,"Hi, how's my order MX413209 doing? No hurry, just curious.",track_order,baja
+ug-0444,es,"Me ha llegado solo un paquete del pedido MX830215, ¿dónde está el resto?",track_order,media
+ug-0444,en,"Only one parcel from order MX830215 has arrived, where's the rest?",track_order,media
+ug-0445,es,El pedido MX365049 sale como enviado pero el número de seguimiento no funciona.,track_order,media
+ug-0445,en,Order MX365049 shows as dispatched but the tracking number doesn't work.,track_order,media
+ug-0461,es,El paquete del pedido MX906154 ha llegado abierto y vacío. ¿Qué hago?,track_order,alta
+ug-0461,en,The parcel for order MX906154 arrived open and empty. What do I do?,track_order,alta
+ug-0465,es,Me cobrasteis el pedido MX692581 hace 15 días y ni siquiera consta como enviado.,track_order,alta
+ug-0465,en,You charged me for order MX692581 15 days ago and it isn't even shown as dispatched.,track_order,alta
+ug-0474,es,"Desde que llega el paquete, ¿cuánto tardáis en reembolsar?",track_refund,baja
+ug-0474,en,"Once the parcel arrives, how long do you take to refund?",track_refund,baja
+ug-0477,es,¿Por qué el reembolso puede ser menor que lo que pagué?,track_refund,baja
+ug-0477,en,Why might the refund be less than what I paid?,track_refund,baja
+ug-0484,es,"Me sale ""reembolsada"" pero en el banco todavía no veo nada.",track_refund,media
+ug-0484,en,"It says ""refunded"" but I still can't see anything in the bank.",track_refund,media
+ug-0490,es,Me habéis reembolsado el producto pero no el envío del pedido MX284915.,track_refund,media
+ug-0490,en,You've refunded the product but not the delivery on order MX284915.,track_refund,media
+ug-0496,es,El punto de recogida perdió mi devolución del pedido MX269731 y ahora no me queréis devolver los 799 €.,track_refund,alta
+ug-0496,en,The pickup point lost my return for order MX269731 and now you won't give me back the €799.,track_refund,alta
+ug-0498,es,llevo 3 semanas esperando mi puto reembolso del pedido MX814305,track_refund,alta
+ug-0498,en,i've been waiting 3 weeks for my bloody refund for order MX814305,track_refund,alta
