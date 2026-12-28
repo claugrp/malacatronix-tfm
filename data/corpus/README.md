@@ -22,8 +22,21 @@ Los archivos de esta carpeta son **datos modificados** ("Enhanced Data") y se di
 |---|---|
 | `intenciones_en.csv` | 4.200 frases en inglés (300 por intención) |
 | `intenciones_es.csv` | Traducción al español, con el mismo `id` que la frase original |
+| `intenciones_train.csv` | Entrenamiento: 5.880 frases (2.940 por idioma, 420 por intención) |
+| `intenciones_val.csv` | Validación: 1.260 frases (630 por idioma, 90 por intención) |
+| `intenciones_test.csv` | Test: 1.260 frases (630 por idioma, 90 por intención) |
+| `traduccion/` | Lotes de traducción por intención, validados con `scripts/ensamblar_traduccion.py` |
 
 Columnas: `id`, `idioma`, `texto`, `intencion`, `categoria_bitext`, `flags` (etiquetas de variación lingüística de Bitext) y `texto_original_bitext`.
+
+## División en entrenamiento, validación y test
+
+`scripts/dividir_corpus.py` divide el corpus bilingüe (8.400 frases) en 70 % / 15 % / 15 %, estratificado por intención y **por grupos**, para evitar fugas de información entre conjuntos:
+
+- Una frase inglesa y su traducción española (mismo `id`) van siempre al mismo conjunto.
+- Las frases españolas idénticas van juntas. Hay 239 repeticiones en español que no existen en inglés: frases inglesas distintas cuyo matiz se pierde al traducir (por ejemplo, *"help me check…"* y *"help me checking…"*).
+
+Los grupos se construyen con una estructura union-find y se reparten con `StratifiedGroupKFold` de scikit-learn (20 pliegues: 14 de entrenamiento, 3 de validación y 3 de test; semilla 42). El script comprueba que ningún grupo aparece en dos conjuntos.
 
 ## Pautas de traducción al español
 

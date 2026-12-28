@@ -4110,7 +4110,7 @@ bx-04107,en,I do not know what I need to do to track the restitution,track_refun
 bx-04108,en,can I see if there is anything new on the refund?,track_refund,REFUND,BIL,can I see if there is anything new on the refund?
 bx-04109,en,want assistance checking the restitution status,track_refund,REFUND,BLQ,want assistance checking the restitution status
 bx-04110,en,I would like to track the restitution,track_refund,REFUND,BLP,I would like to track the restitution
-bx-04111,en,I'm waiting for a restitution of 885 dollras,track_refund,REFUND,BLQZ,I'm waiting for a restitution of {{Refund Amount}} dollras
+bx-04111,en,I'm waiting for a restitution of 885 euros,track_refund,REFUND,BLQZ,I'm waiting for a restitution of {{Refund Amount}} dollras
 bx-04112,en,what do I need to do to track my reimbursement?,track_refund,REFUND,BIL,what do I need to do to track my reimbursement?
 bx-04113,en,where can I see my refund current status?,track_refund,REFUND,BIL,where can I see my refund current status?
 bx-04114,en,"I have to see my refund current status, will you help me?",track_refund,REFUND,BCILP,"I have to see my refund current status, will you help me?"
@@ -4177,7 +4177,7 @@ bx-04174,en,I'm waiting for an rebate of 269 euros,track_refund,REFUND,BLQZ,I'm 
 bx-04175,en,I want to see my compensation current status,track_refund,REFUND,BL,I want to see my compensation current status
 bx-04176,en,I try to see if there are any news on the reimbursement,track_refund,REFUND,BLM,I try to see if there are any news on the reimbursement
 bx-04177,en,need help to check if there are any news on the restitution,track_refund,REFUND,BLMQ,need help to check if there are any news on the restitution
-bx-04178,en,I am waiting for a compensation of 974 doolars,track_refund,REFUND,BLZ,I am waiting for a compensation of {{Refund Amount}} doolars
+bx-04178,en,I am waiting for a compensation of 974 euros,track_refund,REFUND,BLZ,I am waiting for a compensation of {{Refund Amount}} doolars
 bx-04179,en,I'm waiting for a reimbursement of 299 euros,track_refund,REFUND,BLQZ,I'm waiting for a reimbursement of 299dollars
 bx-04180,en,i do not know what to do to check the restitution status,track_refund,REFUND,BELQ,i do not know what to do to check the restitution status
 bx-04181,en,"I expect a refund of €1425, was it processeed",track_refund,REFUND,BCLZ,"I expect a refund of {{Currency Symbol}}{{Refund Amount}}, was it processeed"

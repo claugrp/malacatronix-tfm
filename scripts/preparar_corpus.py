@@ -57,9 +57,10 @@ def rellenar(texto: str, rng: random.Random) -> str:
             texto = texto.replace(marcador, generar(), 1)
     # Bitext a veces escribe la moneda como palabra: la tienda cobra en euros.
     # Primero se separa el número de la palabra pegada ("299dollars" -> "299 dollars")
-    # y luego se sustituye cualquier variante, incluidas erratas como "ddollars".
-    texto = re.sub(r"(\d)(?=d?dollar)", r"\1 ", texto, flags=re.IGNORECASE)
-    texto = re.sub(r"\b(d?dollar\w*|bucks|usd)\b", "euros", texto, flags=re.IGNORECASE)
+    # y luego se sustituye cualquier variante, incluidas erratas como "ddollars",
+    # "dollras" o "doolars" (letras duplicadas o cambiadas de sitio).
+    texto = re.sub(r"(\d)(?=d+o+l+[aor]+)", r"\1 ", texto, flags=re.IGNORECASE)
+    texto = re.sub(r"\b(d+o+l+[aor]+\w*|bucks|usd)\b", "euros", texto, flags=re.IGNORECASE)
     return texto
 
 

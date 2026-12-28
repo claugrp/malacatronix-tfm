@@ -13,7 +13,7 @@ Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atenci
 | Fase | Contenido | Estado |
 |---|---|---|
 | 1 | Requisitos, tienda ficticia, base de conocimiento ES/EN, bibliografía | Completada |
-| 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | Pendiente |
+| 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | En curso: intenciones completado; urgencia pendiente |
 | 3 | Entrenamiento y comparación de clasificadores | Pendiente |
 | 4 | RAG, backend (FastAPI), base de datos e interfaz web | Pendiente |
 | 5 | Evaluación técnica y pruebas con usuarios | Pendiente |
@@ -24,17 +24,21 @@ Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atenci
 ```
 data/
   catalogo/          Catálogo en CSV, fuente de verdad (un archivo por idioma)
+  corpus/            Corpus de intenciones ES/EN y su división (ver data/corpus/README.md)
   kb/es/, kb/en/     Base de conocimiento para el RAG (Markdown)
 docs/
   bibliografia.md    Bibliografía en APA 7, organizada por apartados
 scripts/
   generar_catalogo.py       Genera el catálogo en Markdown desde el CSV
+  preparar_corpus.py        Filtra, deduplica y muestrea Bitext; rellena marcadores
+  ensamblar_traduccion.py   Valida los lotes de traducción y genera el corpus en español
+  dividir_corpus.py         División train/val/test estratificada y por grupos
   verificar_traduccion.py   Comprueba que ES y EN tienen las mismas secciones y cifras
 ```
 
 ## Uso de los scripts
 
-Requieren Python 3.10 o superior y solo la librería estándar. Se ejecutan desde la raíz del repositorio:
+Requieren Python 3.10 o superior. Los de catálogo y traducción usan solo la librería estándar; los del corpus usan pandas y scikit-learn. Se ejecutan desde la raíz del repositorio:
 
 ```bash
 # Regenerar el catálogo después de editar un CSV

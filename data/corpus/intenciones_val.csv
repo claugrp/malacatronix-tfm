@@ -1,0 +1,1261 @@
+id,idioma,texto,intencion,flags
+bx-00003,en,is it possible to cancel order MX877572 ?,cancel_order,BIZ
+bx-00007,en,I need help with cancelling order MX334053,cancel_order,B
+bx-00020,en,i need help canceling purchase MX329258,cancel_order,BLQ
+bx-00036,en,I need help canceling order MX717889,cancel_order,B
+bx-00039,en,i nee help to cancel order MX106814,cancel_order,BQZ
+bx-00048,en,how do i cancel order MX325772,cancel_order,BIQ
+bx-00050,en,cancel purchase00123842,cancel_order,BKLZ
+bx-00053,en,need help with cancelliing order MX207175,cancel_order,BQZ
+bx-00064,en,"I have to cancel purchase MX145561, can I get some help?",cancel_order,BCIL
+bx-00086,en,"I bought the same item twice, cancel order MX403445",cancel_order,BCL
+bx-00088,en,I have an question about cancelling order MX996865,cancel_order,BZ
+bx-00095,en,i dont khow how to cancel order MX974628,cancel_order,BQZ
+bx-00099,en,need help to cancel purchase MX488162,cancel_order,BLQ
+bx-00105,en,"I no longer want order MX816751, I would like to cancel it",cancel_order,BCLNP
+bx-00107,en,what do I have to do to cancel purchase MX174870?,cancel_order,BIL
+bx-00119,en,i bought something i wanna cancel order MX821590,cancel_order,BCQ
+bx-00130,en,"I purchased some items, help me cancel order MX133659",cancel_order,BCLM
+bx-00135,en,have problems wth cancelling order MX169403,cancel_order,BMQZ
+bx-00140,en,i cannot pay for these product how do i cancel the order,cancel_order,BCEILNQZ
+bx-00149,en,"I can't afford purchase MX377746, could you cancel it?",cancel_order,BCILNP
+bx-00154,en,what do I have to do to cancel order MX665158?,cancel_order,BI
+bx-00173,en,I have a problem witrh cancelling purchase MX267753,cancel_order,BLZ
+bx-00185,en,have problems with canceling purchase MX680099,cancel_order,BLMQ
+bx-00190,en,I do not knwo what I need to do to cancel order MX814825,cancel_order,BEZ
+bx-00207,en,could you help me canceling purchase MX624902?,cancel_order,BILP
+bx-00212,en,I can't aford order MX755674,cancel_order,BLNZ
+bx-00218,en,where do i cancel order MX308573,cancel_order,BIQ
+bx-00221,en,where could I cancel purchase MX899550?,cancel_order,BILP
+bx-00241,en,icannot afford order MX189814 could i cancel it,cancel_order,BCEILNPQZ
+bx-00242,en,order cancellation,cancel_order,BK
+bx-00256,en,assistance to cancel order MX676510,cancel_order,B
+bx-00259,en,need help cancelling purchase MX653306,cancel_order,BLQ
+bx-00262,en,I need help cancelling oredr MX543692,cancel_order,BZ
+bx-00266,en,I do not know how to cancel purchase MX865388,cancel_order,BEL
+bx-00272,en,how to cancel the purchase i made,cancel_order,BILQ
+bx-00278,en,would you give me information about cancelling orders?,cancel_order,BIMP
+bx-00281,en,i dont wat order MX359947 cancel it,cancel_order,BCNQZ
+bx-00283,en,where can I cancel order MX167136?,cancel_order,BI
+bx-00284,en,I need assistance cancelling purcjase MX454508,cancel_order,BLZ
+bx-00287,en,problem with canceling purchase MX680828,cancel_order,BL
+bx-00290,en,i cant pay for order MX330914,cancel_order,BNQ
+bx-00295,en,would it be possible to cancel purchase MX761759,cancel_order,BILPQ
+bx-00296,en,"I ordered some item, cancel purchase MX161733",cancel_order,BCL
+bx-00297,en,"I bought some items, help canceling order MX340062",cancel_order,BCLM
+bx-00298,en,i dont know how i can cancel purchase MX170674,cancel_order,BLQ
+bx-00302,en,help me to change a product of purchase MX639131,change_order,BL
+bx-00306,en,i have to switch some bloody products of order MX608993,change_order,BLMQW
+bx-00315,en,I need to change some articles of order MX354801,change_order,BLM
+bx-00344,en,deleter a product from purchase MX299448,change_order,BLZ
+bx-00353,en,I cannot update purchase MX179046,change_order,BELN
+bx-00354,en,I can't edit purchase MX564656,change_order,BLN
+bx-00364,en,I'm trying to edit order MX197793,change_order,BLQ
+bx-00368,en,could i change something of purchase MX347861,change_order,BILPQ
+bx-00376,en,"I want to switch an item of order MX272634, how can I do it?",change_order,BCIL
+bx-00380,en,give em information about updating order MX378085,change_order,BLZ
+bx-00382,en,want assistance switching an item of purchase MX923267,change_order,BLQ
+bx-00385,en,correcting order MX543555,change_order,BL
+bx-00390,en,how do i change some items of order MX794022,change_order,BIMQ
+bx-00391,en,help updating order MX853305,change_order,BL
+bx-00394,en,"I have to correct purchase MX299122, can you help me?",change_order,BCIL
+bx-00395,en,I want assistance editing purchase MX411120,change_order,BL
+bx-00403,en,modify order00004587345,change_order,BLZ
+bx-00404,en,"I have to correct order MX428838, can you help me?",change_order,BCIL
+bx-00425,en,i need help changing several articles of purchase MX697347,change_order,BLMQ
+bx-00429,en,can uhelp me remove several articles from order MX141672,change_order,BILMQ
+bx-00438,en,how to switch a product of order MX373432?,change_order,BIL
+bx-00449,en,could I switch something of order MX414569?,change_order,BILP
+bx-00453,en,changing purchase MX176066,change_order,BL
+bx-00457,en,"I need to change an item of purchase MX751332, help me",change_order,BCL
+bx-00458,en,i need help to delete an article from order MX690341,change_order,BLQ
+bx-00479,en,i cant change some items of order MX946305,change_order,BMNQ
+bx-00483,en,ohw can i add some items to order MX800305,change_order,BIMQZ
+bx-00495,en,can I delete a damn article from order MX680097?,change_order,BILW
+bx-00501,en,problems with correcting order MX852470,change_order,BLM
+bx-00503,en,"I missed a product in order MX313487, can I add it?",change_order,BCIL
+bx-00512,en,"I want to add something to purchase MX153266, help me",change_order,BCL
+bx-00524,en,i want help to delete some products from order MX768061,change_order,BLMQ
+bx-00555,en,chnaging order MX361650,change_order,BZ
+bx-00562,en,add article to order MX750810,change_order,BKL
+bx-00563,en,need help to deete a fucking item from order MX885884,change_order,BLQWZ
+bx-00567,en,how could I add some damn products to order MX270395?,change_order,BILMPW
+bx-00576,en,need help with switching a product of order MX448321,change_order,BLQ
+bx-00577,en,"I have to swap some items of purchase MX920391, help me",change_order,BCLM
+bx-00578,en,help with adding several damn articles to order MX531712,change_order,BLMW
+bx-00582,en,how can I delete some products from purchase MX870763 ?,change_order,BILMZ
+bx-00583,en,help editing order MX950132,change_order,BL
+bx-00588,en,question about changing purchase MX835343,change_order,BL
+bx-00591,en,how do I add some articles to purchase MX140605?,change_order,BILM
+bx-00592,en,I need to remove several articles from purchase MX593554,change_order,BLM
+bx-00597,en,i need assistance to delete a product from order MX466643,change_order,BLQ
+bx-00605,en,i have issues modifying my delivery address,change_shipping_address,BLMQ
+bx-00606,en,I have errors trying to edit the address,change_shipping_address,BLM
+bx-00614,en,can you help me correct my delivery address?,change_shipping_address,BIL
+bx-00618,en,I have a trouble changing the delivery address,change_shipping_address,BL
+bx-00619,en,I have a truble editing my shipping address,change_shipping_address,BLZ
+bx-00628,en,i want support trying to change the address,change_shipping_address,BLQ
+bx-00631,en,need help to modify the shipping address,change_shipping_address,BLQ
+bx-00638,en,I need support modifying the shipping address,change_shipping_address,BL
+bx-00639,en,I want assistance trying to change my delivery address,change_shipping_address,BL
+bx-00642,en,help to modify my fucking shipping address,change_shipping_address,BLW
+bx-00646,en,I have to change the delivery adfress,change_shipping_address,BLZ
+bx-00656,en,their is a problem trying to update my delivery address,change_shipping_address,BLZ
+bx-00668,en,how can i find information about correcting the address,change_shipping_address,BILQ
+bx-00672,en,where to edit my delivery address?,change_shipping_address,BIL
+bx-00676,en,issue updating address,change_shipping_address,BKL
+bx-00687,en,I do not know how I could change my address,change_shipping_address,BELP
+bx-00693,en,help updating my shipping address,change_shipping_address,BL
+bx-00695,en,how to update the shipping address?,change_shipping_address,BIL
+bx-00703,en,can ya help me update my delivery address,change_shipping_address,BILQ
+bx-00709,en,i need support editing my shipping adress,change_shipping_address,BLQZ
+bx-00711,en,error editing shipping address,change_shipping_address,BKL
+bx-00712,en,"I want to modify the address, how can I do it?",change_shipping_address,BCIL
+bx-00724,en,can utell me about a shipping addres modification,change_shipping_address,BILQZ
+bx-00728,en,I chose a wrong address by mistake,change_shipping_address,BL
+bx-00741,en,want assistance trying to update my shipping address,change_shipping_address,BLQ
+bx-00746,en,"my address has changed, I want to edit it",change_shipping_address,BCL
+bx-00768,en,I want help trying to update my shipping address,change_shipping_address,BL
+bx-00771,en,have a question about an address update,change_shipping_address,BLQ
+bx-00777,en,help trying to modify the delivery address,change_shipping_address,BL
+bx-00782,en,there is a trouble correcting my delivery adxdress,change_shipping_address,BLZ
+bx-00784,en,can you tell me about editing the shipping address?,change_shipping_address,BIL
+bx-00787,en,I have errors correcting the address,change_shipping_address,BLM
+bx-00799,en,I try to edit my address,change_shipping_address,BL
+bx-00800,en,I want supports editing my address,change_shipping_address,BLM
+bx-00802,en,II need support trying to edit the address,change_shipping_address,BLZ
+bx-00805,en,i have errors trying to modify the address,change_shipping_address,BLMQ
+bx-00833,en,I have entered a wrong shipping address by mistae,change_shipping_address,BLZ
+bx-00836,en,"the damn shipping address has changed, can I correct it?",change_shipping_address,BCILW
+bx-00839,en,tell me about a shipping address correction,change_shipping_address,BL
+bx-00841,en,I have a trouble editing the address,change_shipping_address,BL
+bx-00861,en,I want help changing the bloody delivery address,change_shipping_address,BLW
+bx-00863,en,"I have entered a wrong address, could I correct it?",change_shipping_address,BCILP
+bx-00865,en,I want supports changing my delivery address,change_shipping_address,BLM
+bx-00880,en,want assistance trying to change the shipping address,change_shipping_address,BLQ
+bx-00892,en,I want supports changing my sxhipping address,change_shipping_address,BLMZ
+bx-00900,en,I have to see what payment options are available,check_payment_methods,BL
+bx-00901,en,I try to see th accepted payment options,check_payment_methods,BLZ
+bx-00903,en,tell me ur alowed payment options,check_payment_methods,BLQZ
+bx-00912,en,"I want to see what damn payment methods are allowed, help me",check_payment_methods,BCLW
+bx-00916,en,want help to see what paymentmethods are allowed,check_payment_methods,BLQZ
+bx-00945,en,I need assistance to see what payment methods are available,check_payment_methods,BL
+bx-00948,en,where can I list your accepted payment optiions?,check_payment_methods,BILZ
+bx-00950,en,help me seeing what payment options you accept,check_payment_methods,BL
+bx-00956,en,want help to see ur allowedpayment modalities,check_payment_methods,BLQZ
+bx-00958,en,"I need to list the allowed payment options, can you help me?",check_payment_methods,BCIL
+bx-00966,en,see your payment methods,check_payment_methods,BL
+bx-00991,en,can you help me checking wha payment options you accept?,check_payment_methods,BILZ
+bx-00997,en,I do not know how to see the accepted payment methods,check_payment_methods,BEL
+bx-01016,en,can ya help me to check what payment methods ya accept,check_payment_methods,BIQ
+bx-01026,en,can uhelp me to list the allowed payment mehtods,check_payment_methods,BILQZ
+bx-01027,en,I don't know how to list your allowed payment options,check_payment_methods,BL
+bx-01034,en,I don't know how I could list your payment modalities,check_payment_methods,BLP
+bx-01051,en,I try to list your available payment methoids,check_payment_methods,BLZ
+bx-01065,en,how can I list the accepted payment modalitiues?,check_payment_methods,BILZ
+bx-01066,en,i want assistance checking what paytment methods ya accept,check_payment_methods,BQZ
+bx-01071,en,I am trying to check the accepted payment modalities,check_payment_methods,BL
+bx-01076,en,I don't know how to see the accepted payment methods,check_payment_methods,BL
+bx-01087,en,"I need to see your payment modalities, how can I do it?",check_payment_methods,BCIL
+bx-01092,en,I have to see what payment methods you acecpt,check_payment_methods,BLZ
+bx-01097,en,help me to check ur allowed payment options,check_payment_methods,BLQ
+bx-01117,en,I do not know how I can see the accepted payment options,check_payment_methods,BEL
+bx-01119,en,I don't know how I could list the allowed payment modalities,check_payment_methods,BLP
+bx-01123,en,need assistance to list ur fucking payment methods,check_payment_methods,BLQW
+bx-01124,en,I want help to see your available payment modalities,check_payment_methods,BL
+bx-01133,en,I need help checking the allowed payment modalities,check_payment_methods,BL
+bx-01134,en,want help seeing the accepted payment methods,check_payment_methods,BLQ
+bx-01135,en,want assistance to check your accepted payment options,check_payment_methods,BLQ
+bx-01141,en,I'm trying to check ur accepted payment otions,check_payment_methods,BLQZ
+bx-01150,en,"I have got to list the payment options, how can I do it?",check_payment_methods,BCIL
+bx-01155,en,I want to see what payment options are availabl,check_payment_methods,BLZ
+bx-01157,en,I need help to see the accepted paayment options,check_payment_methods,BLZ
+bx-01160,en,what do I have to do to see what payment options you accept?,check_payment_methods,BIL
+bx-01161,en,check accepted payment methoxs,check_payment_methods,BKLZ
+bx-01163,en,I want assistance listing the accepted paymment options,check_payment_methods,BLZ
+bx-01171,en,want help to see what payment methods are allowed,check_payment_methods,BLQ
+bx-01183,en,i want assistanec to list ur payment options,check_payment_methods,BLQZ
+bx-01186,en,check the payment options,check_payment_methods,BL
+bx-01187,en,I want assistance seeing your available payment modalities,check_payment_methods,BL
+bx-01189,en,I am trying to see what payment options are available,check_payment_methods,BL
+bx-01192,en,help me listing your available payment methods,check_payment_methods,BL
+bx-01202,en,help me see in which cases can i ask to be refunded,check_refund_policy,BLQ
+bx-01210,en,need assistance to check ur reimbursement policy,check_refund_policy,BLQ
+bx-01211,en,help me checking in what cases can i ask for refunds,check_refund_policy,BQ
+bx-01220,en,I want help seeing in which situations can I request refunds,check_refund_policy,BL
+bx-01226,en,I try to check your damn money back guarantee,check_refund_policy,BLW
+bx-01227,en,show your money back guarantee,check_refund_policy,BKL
+bx-01244,en,what do i have to do to check  ur damn reimbursement policy,check_refund_policy,BILQWZ
+bx-01249,en,I have got to see in which cases can I ask to be reimbursed,check_refund_policy,BL
+bx-01251,en,I need help to see in what cases can I ask to be refunded,check_refund_policy,BL
+bx-01252,en,help me see in what situations can i request to be refunded,check_refund_policy,BLQ
+bx-01259,en,I'm trying to see in what cases can i request refunds,check_refund_policy,BLQ
+bx-01267,en,what do I have to do to check your reimbursement policy?,check_refund_policy,BIL
+bx-01269,en,I want to check in which situations czn I ask for a refund,check_refund_policy,BLZ
+bx-01271,en,want assistance seeing ur money back guarantee,check_refund_policy,BLQ
+bx-01287,en,I need assistance seeing how long refunds take,check_refund_policy,BL
+bx-01288,en,help me checking in what cases can I ask for  reimbursements,check_refund_policy,BLZ
+bx-01313,en,I need to see in what situations can I ask to be reimbursed,check_refund_policy,BL
+bx-01320,en,want help seeing in which cases can i request a refund,check_refund_policy,BLQ
+bx-01322,en,need to see in what situations can i ask to be refunded,check_refund_policy,BLQ
+bx-01323,en,how long do refunds take?,check_refund_policy,BI
+bx-01326,en,help me to see in which cases can I request a reimbursement,check_refund_policy,BL
+bx-01328,en,assistance to check ur refund pollicy,check_refund_policy,BQZ
+bx-01334,en,want assistance seeing in what cases can I request a refund,check_refund_policy,BLQ
+bx-01351,en,want help to see in what cases can I request reimbursements,check_refund_policy,BLQ
+bx-01356,en,"I need to see your reimbursement policy, how do I do it?",check_refund_policy,BCIL
+bx-01364,en,"I have to see your refund policy, will you help me?",check_refund_policy,BCILP
+bx-01379,en,help seeing in which cases can I ask for reimbursements,check_refund_policy,BL
+bx-01384,en,help me check in which cvases can i ask for my money back,check_refund_policy,BLQZ
+bx-01388,en,help me see in which situations cani ask to be refunded,check_refund_policy,BLQZ
+bx-01406,en,I need to see in what situations can I ask to be refunded,check_refund_policy,BL
+bx-01413,en,want help to see in what cases can i ask for reimbursements,check_refund_policy,BLQ
+bx-01423,en,i need assistance to check ur refund policy,check_refund_policy,BQ
+bx-01425,en,hlp seeing ur money back guarantee,check_refund_policy,BLQZ
+bx-01439,en,help me to see in which cases can i ask for my money back,check_refund_policy,BLQ
+bx-01443,en,want help seeing in what cases can i request a reimbursement,check_refund_policy,BLQ
+bx-01456,en,show me how long refunds take,check_refund_policy,B
+bx-01458,en,helpme check your refund policy,check_refund_policy,BZ
+bx-01464,en,check how long reinbursements usually take,check_refund_policy,BLZ
+bx-01471,en,help me see in which situations can I ask to be refunded,check_refund_policy,BL
+bx-01474,en,check ur money back guarantee,check_refund_policy,BKLQ
+bx-01477,en,wanna see in which cases can i ask for a reimbursement,check_refund_policy,BLQ
+bx-01482,en,could you show me in what situations can I ask for refunds?,check_refund_policy,BILP
+bx-01485,en,i want assistance to check how long refunds take,check_refund_policy,BQ
+bx-01494,en,help to check in whatcases can I request my money back,check_refund_policy,BLZ
+bx-01497,en,help me to see in which cases can I ask for a refund,check_refund_policy,BL
+bx-01500,en,can I make a consumer reclamation against your organization?,complaint,BIL
+bx-01517,en,I have to make a complaint against your company,complaint,BL
+bx-01522,en,where do i file an customer claim against ur business,complaint,BILQZ
+bx-01524,en,my experience with uhas been bad i wanna make a bloody claim,complaint,BCLQW
+bx-01527,en,can you help me to lodge a customer reclamation?,complaint,BIL
+bx-01535,en,need help to file a damn claim against your organization,complaint,BLQW
+bx-01539,en,i dont know how to make a reclamation against ur company,complaint,BLQ
+bx-01552,en,I want help to lodge a customer claim,complaint,BL
+bx-01564,en,help me to file a custoer complaint against ur company,complaint,BLQZ
+bx-01587,en,my experience with ur brand was awful make a claim,complaint,BCLQ
+bx-01588,en,could I make a goddamn reclamation?,complaint,BILPW
+bx-01595,en,I try to file a complaint against your company,complaint,BL
+bx-01596,en,help me lodge a consumer complaint against your busness,complaint,BLZ
+bx-01606,en,complaint against ur company,complaint,BLQ
+bx-01607,en,how tolodge a customer complaint,complaint,BILQZ
+bx-01620,en,"I am not happy with your work, help to file a reclamation",complaint,BCEL
+bx-01623,en,want help filing a claim,complaint,BLQ
+bx-01628,en,I do not know what I need to do to make a reclamation,complaint,BEL
+bx-01629,en,is it possible to lodge a complaint against your business?,complaint,BIL
+bx-01632,en,want help filing a consumer cliam against your company,complaint,BLQZ
+bx-01636,en,I have to file a complaint against your organization,complaint,BL
+bx-01640,en,make customer claim against your organization,complaint,BKL
+bx-01644,en,"I am unhappy with your service, help to make a claim",complaint,BCL
+bx-01647,en,I want help filing a reclamation,complaint,BL
+bx-01653,en,how can I make a consumer reclamation against your business?,complaint,BIL
+bx-01654,en,where to make a customer complaint against ur company,complaint,BILQ
+bx-01656,en,i have to lodge a complaint against ur business,complaint,BLQ
+bx-01657,en,how to file a claim against your organization?,complaint,BIL
+bx-01666,en,can ya help me to lodge a reclamatiom against ur company,complaint,BILQZ
+bx-01680,en,want assistance to make a consumer reclamation,complaint,BLQ
+bx-01685,en,I want help to make a customer claim against your busines,complaint,BLZ
+bx-01688,en,can you help me to file a customer reclamation?,complaint,BIL
+bx-01692,en,i do not know what to do to make a claim against ur company,complaint,BELQ
+bx-01702,en,where can I make a customer claim?,complaint,BIL
+bx-01707,en,could you help me lodging a claim?,complaint,BILP
+bx-01722,en,I do not know what I have to do to make a reclamation,complaint,BEL
+bx-01723,en,i have to lodge a consumer claim against ur ocmpany,complaint,BLQZ
+bx-01731,en,assistance lodging a customer reclamation against ur copany,complaint,BLQZ
+bx-01740,en,where do I file an customer claim against your organization?,complaint,BILZ
+bx-01756,en,I have got to make a complaint against your company,complaint,BL
+bx-01760,en,"my experience with your brand was too bad, lodge a complaint",complaint,BCL
+bx-01761,en,I do not know how I can make a reclamation,complaint,BEL
+bx-01785,en,help me to file a customer claim,complaint,BL
+bx-01797,en,need assistance to file a consumer cclaim,complaint,BLQZ
+bx-01799,en,help me to lodge a customer claim,complaint,BL
+bx-01805,en,I want assistance chatting with an operator,contact_human_agent,BL
+bx-01807,en,I do not know what I need to do to speak to a human agent,contact_human_agent,BEL
+bx-01811,en,"I cannot understand anything you say, contact an agent",contact_human_agent,BCEL
+bx-01816,en,"I don't understand you, can you help me talk with an agent?",contact_human_agent,BCIL
+bx-01822,en,i dont know wht i have to do to contact a person,contact_human_agent,BLQZ
+bx-01824,en,can i chat with a person,contact_human_agent,BILQ
+bx-01825,en,I try to speak to an assistant,contact_human_agent,BL
+bx-01829,en,i try to talk with an assistant,contact_human_agent,BLQ
+bx-01839,en,can I talk to a person?,contact_human_agent,BIL
+bx-01846,en,can I contact a human agent?,contact_human_agent,BIL
+bx-01851,en,I need help to speak to someond,contact_human_agent,BLZ
+bx-01861,en,i do not knw how to talk to somebody,contact_human_agent,BELQZ
+bx-01868,en,is it possible to chat with an operator?,contact_human_agent,BIL
+bx-01876,en,"I can't understand you, assistance speaking to an assistant",contact_human_agent,BCL
+bx-01881,en,i cant hcat with somebody,contact_human_agent,BLQZ
+bx-01889,en,"you are not being helpful, how can I chat with an assistant?",contact_human_agent,BCEIL
+bx-01890,en,I wanty to contact an operator,contact_human_agent,BLZ
+bx-01910,en,i do not know what i need to do to speak with a person,contact_human_agent,BELQ
+bx-01916,en,I have got to talk to an agent,contact_human_agent,B
+bx-01920,en,i dont know what to do to chat with a human agent,contact_human_agent,BLQ
+bx-01923,en,i do not know what i need to do to talk with a human agent,contact_human_agent,BELQ
+bx-01926,en,I have tl talk to a live agent,contact_human_agent,BLZ
+bx-01932,en,need assistance speaking to a human agent,contact_human_agent,BLQ
+bx-01933,en,help me speaking to an assistant,contact_human_agent,BL
+bx-01941,en,i dont know what to do to chat with a fucking assistant,contact_human_agent,BLQW
+bx-01943,en,I do not know what I ned to do to speak with an agent,contact_human_agent,BELZ
+bx-01945,en,I need help to speak with a human agent,contact_human_agent,BL
+bx-01962,en,what do I have to do to cntact an assistant?,contact_human_agent,BILZ
+bx-01975,en,assistance to speak to an operator,contact_human_agent,BL
+bx-01978,en,can I talk to somebody?,contact_human_agent,BIL
+bx-01990,en,could I contact an operator?,contact_human_agent,BILP
+bx-01992,en,I don't know what I need to do to speak with a human agent,contact_human_agent,BL
+bx-02017,en,I want to contact an operator,contact_human_agent,BL
+bx-02022,en,"I don't understand you, I need to talk to a human agent",contact_human_agent,BCL
+bx-02036,en,I do not know what I need to do to chat with somebody,contact_human_agent,BEL
+bx-02037,en,i dont know how to speak to an agent,contact_human_agent,BLQ
+bx-02053,en,i try to speak with an agent,contact_human_agent,BLQ
+bx-02060,en,help me talk with an agent,contact_human_agent,BL
+bx-02061,en,is it possible to talk to a damn assistant?,contact_human_agent,BILW
+bx-02069,en,is it possible to talk with asn operator?,contact_human_agent,BILZ
+bx-02072,en,I want to contact a human agent,contact_human_agent,BL
+bx-02083,en,i need help speaking with a person,contact_human_agent,BLQ
+bx-02089,en,"you are not helpful at all, I have got to talk to someone",contact_human_agent,BCEL
+bx-02090,en,I need help to talk with a human agent,contact_human_agent,BL
+bx-02098,en,can you help me contact somebody?,contact_human_agent,BIL
+bx-02115,en,where can I see what shipment options I have?,delivery_options,BILM
+bx-02118,en,can I place an order from the Canary Islands?,delivery_options,BIS
+bx-02120,en,could you show me what shipping options are there?,delivery_options,BILMP
+bx-02122,en,wanna see what shipment methods i can choose how do i do it,delivery_options,BCILMQ
+bx-02125,en,show the available shipment methods,delivery_options,BL
+bx-02132,en,help me to see the goddamn delivery options,delivery_options,BLW
+bx-02150,en,"I want to check the options for shipping, help me",delivery_options,BCL
+bx-02151,en,help me check what delivery options you offer,delivery_options,BM
+bx-02153,en,where do I see what methods for delivery are there?,delivery_options,BILM
+bx-02156,en,show the available methods for shipment,delivery_options,BL
+bx-02183,en,do ya ship toJapan,delivery_options,BILQSZ
+bx-02186,en,where do I see what fucking shipment methods are there?,delivery_options,BILMW
+bx-02189,en,"I have to see what shipment options you offer, I need help",delivery_options,BCLM
+bx-02198,en,"I want to see what shipment options I have, how do I do it?",delivery_options,BCILM
+bx-02224,en,checking the available methods for shipment,delivery_options,BL
+bx-02228,en,I do not know how I can see the methods for shipping,delivery_options,BEL
+bx-02229,en,need help to see what shipment options I can choose,delivery_options,BLMQ
+bx-02231,en,help me check what shipping methods are available,delivery_options,BLM
+bx-02232,en,I would like to check the options for shipping,delivery_options,BLP
+bx-02244,en,I want help to check the bloody shipment methods,delivery_options,BLW
+bx-02250,en,where do I see what delivery methods are there?,delivery_options,BILM
+bx-02252,en,how to check the options for delivery?,delivery_options,BI
+bx-02254,en,i dont know how i can see the options for shipping,delivery_options,BLQ
+bx-02255,en,I don't know what I have to do to see the delivery options,delivery_options,BL
+bx-02264,en,can you help me checking the options for shipment?,delivery_options,BIL
+bx-02268,en,"I want to see what shipping options I can choose, help me",delivery_options,BCLM
+bx-02281,en,I don't know what to do to see the delivery options,delivery_options,BL
+bx-02294,en,"I am looking for the delivery options, can you help me?",delivery_options,BCEI
+bx-02301,en,can you help me check what shipment methods are there?,delivery_options,BILM
+bx-02309,en,I need assistance to see what shipment options you offer,delivery_options,BLM
+bx-02314,en,"I want to see what shipment options I can choose, help me",delivery_options,BCLM
+bx-02329,en,"I want to check the shipment methods, how can I do it?",delivery_options,BCIL
+bx-02334,en,help me to see what shipping options are available,delivery_options,BLM
+bx-02341,en,need to see the shipment options help me,delivery_options,BCLQ
+bx-02342,en,I need assistance checking the options for shipment,delivery_options,BL
+bx-02357,en,i have got to see the delivery methods how do i do it,delivery_options,BCILQ
+bx-02376,en,i do not know what to do to see the options for shipping,delivery_options,BELQ
+bx-02381,en,could you tell me about the options for shipping?,delivery_options,BILP
+bx-02382,en,help me seeing what delivery methods I can choose,delivery_options,BLM
+bx-02383,en,where to check the options for shipment,delivery_options,BILQ
+bx-02384,en,I don't know how to check what shipment methods you offer,delivery_options,BLM
+bx-02390,en,assistance to see what options for delivery you offer,delivery_options,BLM
+bx-02392,en,"I want to see what shipping options I have, how to do it?",delivery_options,BCILM
+bx-02394,en,check the available methods for delivery,delivery_options,BL
+bx-02398,en,I don't know how I can check what shipping options you offer,delivery_options,BLM
+bx-02405,en,I have to check when my product is going to arrive,delivery_period,BL
+bx-02412,en,how to see how long it takes for my delivery to arrive?,delivery_period,BIL
+bx-02425,en,"I want to see how long the shipping takes, how can I do it?",delivery_period,BCIL
+bx-02439,en,I am calling to see how long the shipping takes,delivery_period,BL
+bx-02441,en,i have got to check when my shipment is gonna arrive,delivery_period,BLQ
+bx-02442,en,where could i see when my order is gonna arrive,delivery_period,BILPQ
+bx-02444,en,"I want to see when will my product arrive, how can I do it?",delivery_period,BCIL
+bx-02453,en,I need to see how soon can I expect my shipment,delivery_period,BL
+bx-02462,en,I am trying to check how soon can I expect the damn shipment,delivery_period,BLW
+bx-02463,en,how to check how soon can i expect the item,delivery_period,BIQ
+bx-02468,en,need help checking how soon can I expect my item,delivery_period,BLQ
+bx-02477,en,I need to check how long it takes for the delivery to arrive,delivery_period,BL
+bx-02502,en,I need to see when will my product arrive,delivery_period,BL
+bx-02505,en,can you show me how soon can I expect my parcel?,delivery_period,BIL
+bx-02508,en,what is the delivery period for this order,delivery_period,BIQ
+bx-02509,en,help me checking how soon can I expect my order,delivery_period,BL
+bx-02513,en,"I want to see how soon can I expect the parcel, I need help",delivery_period,BCL
+bx-02516,en,delivery period,delivery_period,BK
+bx-02524,en,"I have got to see when will my item arrive, how do I do it?",delivery_period,BCIL
+bx-02526,en,can you help me see how soon can I expect the product?,delivery_period,BIL
+bx-02540,en,help me to see how long it takes for my damn order to arrive,delivery_period,BLW
+bx-02545,en,help to see how soon can I expect my order,delivery_period,BL
+bx-02552,en,i dont know how to check when my product is gonna arrive,delivery_period,BLQ
+bx-02553,en,how can I see when my article is going to arrive?,delivery_period,BIL
+bx-02554,en,i try to seehow long it takes for my package to arrive,delivery_period,BLQZ
+bx-02560,en,where to see hwen my delivery is going to arrive?,delivery_period,BILZ
+bx-02563,en,where do I see how long it takes for the purchase to arrive?,delivery_period,BIL
+bx-02588,en,I have got to see how soon can I expect my article,delivery_period,BL
+bx-02594,en,"I need to see when will my parcel arrive, how to do it?",delivery_period,BCIL
+bx-02595,en,what do I have to do to checkhow soon can I expect my order?,delivery_period,BILZ
+bx-02596,en,i have gt to check when will my purchase arrive,delivery_period,BLQZ
+bx-02598,en,I want help checking when my shipment is going to arrive,delivery_period,BL
+bx-02601,en,how can i see how long it takes for my purchase to arrive,delivery_period,BILQ
+bx-02603,en,need assistance to see how soon can I expect my article,delivery_period,BLQ
+bx-02632,en,assistance to see how long it takes for my item to arrive,delivery_period,BL
+bx-02639,en,I try to see how soon can I expect the parcel,delivery_period,BL
+bx-02645,en,"I have to see how soon can I expect my product, help me",delivery_period,BCL
+bx-02648,en,wanna see how soon can i expect my parcel how can i do it,delivery_period,BCILQ
+bx-02650,en,"I am trying to find shipping periods, could you help me?",delivery_period,BCEILP
+bx-02655,en,assistance seeing how long it takes for my parcel to arrive,delivery_period,BL
+bx-02668,en,I am trying to see when will my purchase arrive,delivery_period,BL
+bx-02669,en,where to check how soon can I expect my product ?,delivery_period,BILZ
+bx-02683,en,I try to see how soon can I expect my parcel,delivery_period,BL
+bx-02697,en,how do i see when will my purchase arrive,delivery_period,BILQ
+bx-02699,en,I want information about the fucking delivey period,delivery_period,BMWZ
+bx-02701,en,I am calling to get my goddamn invoices from Emma,get_invoice,BLMW
+bx-02704,en,i dont know what i have to do to download the invoice #12588,get_invoice,BLQ
+bx-02708,en,i dont know  what i have to do to download the bill #12588,get_invoice,BLQZ
+bx-02713,en,send me bill #85632,get_invoice,BKL
+bx-02716,en,I don't know what to do to downlod bill #12588,get_invoice,BLZ
+bx-02718,en,need to get my bill #12588,get_invoice,BLQ
+bx-02743,en,i dont know what i need to do to download the bill #85632,get_invoice,BLQ
+bx-02745,en,I'm trying to download invoice #85632,get_invoice,BLQ
+bx-02749,en,i lost the bill from Ana send it to me,get_invoice,BCLQ
+bx-02756,en,I do not know what I need to do to get bill #85632,get_invoice,BEL
+bx-02765,en,I don't know what I need to do to download my invoice #12588,get_invoice,BL
+bx-02770,en,can uhelp me to get my bill from James,get_invoice,BILQ
+bx-02773,en,"I need to download my invoice #12588, can you help me?",get_invoice,BCIL
+bx-02776,en,I do not know what to do to get the invoice #37777,get_invoice,BE
+bx-02781,en,help to get my bills from Lucía,get_invoice,BLM
+bx-02790,en,could i get the damn invoice from Laura,get_invoice,BIPQW
+bx-02791,en,assistance to dowmload the invoice from Laura,get_invoice,BLZ
+bx-02796,en,wanna get my bill from Emma,get_invoice,BLQ
+bx-02815,en,i do not know what i have to do to  get invoice #85632,get_invoice,BEQZ
+bx-02817,en,what do I have to do to download the invoice #12588?,get_invoice,BIL
+bx-02827,en,I do not know how to download the bill #12588,get_invoice,BEL
+bx-02837,en,hhow to get the invoices from Laura?,get_invoice,BIMZ
+bx-02848,en,i have to download my bills from 7 last weeks i need help,get_invoice,BCLMQ
+bx-02854,en,i dont know what i have to do to download my bill #37777,get_invoice,BLQ
+bx-02858,en,can you help me downloading the invoice #12588?,get_invoice,BIL
+bx-02867,en,i have got to download the bill #85632 how do i do it,get_invoice,BCILQ
+bx-02875,en,can I get my bill #12588?,get_invoice,BIL
+bx-02877,en,need to get the invoicefrom Javier can i get some help,get_invoice,BCIQZ
+bx-02879,en,I don't know what I have to do to download the bill #37777,get_invoice,BL
+bx-02881,en,I don't know what I have to do to get the bill #85632,get_invoice,BL
+bx-02887,en,"I want to get my invoices from David, how can I do it?",get_invoice,BCILM
+bx-02888,en,wanna downlpad my bill from Laura,get_invoice,BLQZ
+bx-02889,en,I do not know what to do to download the invoice #12588,get_invoice,BEL
+bx-02894,en,I call to get the bills from Sarah,get_invoice,BLM
+bx-02913,en,how to download the invoice from Marta?,get_invoice,BIL
+bx-02917,en,I need assistance to download my bill from Thomas,get_invoice,BL
+bx-02931,en,need to download my invoice #37777 will ya help me,get_invoice,BCILPQ
+bx-02933,en,"I have got to download bill #85632, help me",get_invoice,BCL
+bx-02966,en,i have got to download my invoice #12588 how do i do it,get_invoice,BCILQ
+bx-02968,en,getting invoices,get_invoice,BKM
+bx-02977,en,is it possible to download invoice #12588?,get_invoice,BIL
+bx-02983,en,i do not know how to download my bill from Lucía,get_invoice,BELQ
+bx-02985,en,"I have got to download the invoice #37777, how can I do it?",get_invoice,BCIL
+bx-02991,en,help to get bill #00108,get_invoice,BL
+bx-02998,en,getting invoice from five months ago,get_invoice,BKM
+bx-03000,en,i have got to ask for reabtes,get_refund,BLMQZ
+bx-03005,en,i have paid €873 for an item help me receive a compensation,get_refund,BCELMQV
+bx-03018,en,need help obtaining rebates,get_refund,BLMQ
+bx-03019,en,what do I have to do to obtain rebates?,get_refund,BILM
+bx-03026,en,assistance to demand reimbursements,get_refund,BLM
+bx-03062,en,need help tyo obtain fucking compensations,get_refund,BLMQWZ
+bx-03069,en,how can I get refunds of my money?,get_refund,BIM
+bx-03074,en,how can i get a refund,get_refund,BIQ
+bx-03083,en,need assistance to request rebates of my money,get_refund,BLMQ
+bx-03085,en,"I paid €1009 for a product, is it possible to get a refund?",get_refund,BCIM
+bx-03089,en,help to obtain a compensation of my money,get_refund,BL
+bx-03097,en,i do not know how i can request a rebate of my money,get_refund,BELQ
+bx-03100,en,where to ask for reimbursements of money ?,get_refund,BILMZ
+bx-03105,en,how long till i receive a rebate,get_refund,BILQ
+bx-03108,en,when am  i receiving my refund of money,get_refund,BILQZ
+bx-03116,en,where can I get a reimbursement?,get_refund,BIL
+bx-03135,en,i dont know what i need to do to request rebates,get_refund,BLMQ
+bx-03137,en,I do not know what to do to obtain compensations of my money,get_refund,BELM
+bx-03139,en,i want assistance to obtain rebates,get_refund,BLMQ
+bx-03140,en,help me request damn restitutions of money,get_refund,BLMW
+bx-03143,en,assistance to ask for compensations,get_refund,BLM
+bx-03166,en,i paidx €70 for an article want help to obtain a refund,get_refund,BCLMQZ
+bx-03169,en,I don't know how I can receive reimbursements of money,get_refund,BLM
+bx-03171,en,is it possible to request reimbursements of money?,get_refund,BILM
+bx-03181,en,asking for reimbursement of money,get_refund,BKL
+bx-03182,en,I do not know what I need to do to obtain my money back,get_refund,BEL
+bx-03193,en,assistance to get a rebate,get_refund,BL
+bx-03194,en,I do not know how I could ask for goddamn refunds,get_refund,BELMPW
+bx-03200,en,I don't know how to demand a restitution of my money,get_refund,BL
+bx-03207,en,where can I receive a rebate of my money?,get_refund,BIL
+bx-03219,en,can ya help me requesting a rebate of my money,get_refund,BILQ
+bx-03227,en,I need help to receive restitutions of money,get_refund,BLM
+bx-03244,en,reimbursing 292 euros,get_refund,BKLMZ
+bx-03248,en,can you help me get a restitution of my money?,get_refund,BIL
+bx-03252,en,can yahelp me getting a compensation,get_refund,BILQZ
+bx-03253,en,i need assistance to obtain reimbursementsof money,get_refund,BLMQZ
+bx-03260,en,i do not know what i have to do to get my money back,get_refund,BEQ
+bx-03268,en,where do I get reimbursements of my money?,get_refund,BILM
+bx-03274,en,how do i obtain a reimbursement of money,get_refund,BILQ
+bx-03278,en,getting refund of money,get_refund,BK
+bx-03283,en,i dont know how to ask for compensations of money,get_refund,BLMQ
+bx-03291,en,I don't know how to demand restitutions of my money,get_refund,BLM
+bx-03293,en,is it possible to ask for an rebate of my money,get_refund,BILQZ
+bx-03296,en,how do I receive reimbursements of my mopney?,get_refund,BILMZ
+bx-03297,en,how can I obtain refunds of my money?,get_refund,BILM
+bx-03311,en,I don't know how I can inform of problems with payments,payment_issue,BLM
+bx-03319,en,how to report an issue with online payments?,payment_issue,BILM
+bx-03321,en,is it possible to report errors with payments?,payment_issue,BILM
+bx-03323,en,I need assistance reporting issues with online payments,payment_issue,BLM
+bx-03336,en,I want assistance to notify of troubles with online payments,payment_issue,BLM
+bx-03346,en,can ya help me to inform of a problem with payment,payment_issue,BILQ
+bx-03350,en,help solving a trouble with online payment,payment_issue,BL
+bx-03357,en,how can i inform of a payment problem,payment_issue,BILQ
+bx-03365,en,help me notifying of problems with online payments,payment_issue,BLM
+bx-03366,en,want help reporting bloody troubles with payments,payment_issue,BLMQW
+bx-03367,en,troubles with online payments,payment_issue,BKLM
+bx-03372,en,"I can't make a transfer, help to inform of a payment error",payment_issue,BCL
+bx-03377,en,i need help to inform of issues with online payments,payment_issue,BLMQ
+bx-03396,en,my card was declined help to inform oof a payment issue,payment_issue,BCLQZ
+bx-03402,en,need help reporting errors with online payments,payment_issue,BLMQ
+bx-03406,en,I want help notifying of troubles with payments,payment_issue,BLM
+bx-03410,en,can you help me notifying of an issue with payment?,payment_issue,BIL
+bx-03411,en,need assistance informing of a trouble with payment,payment_issue,BLQ
+bx-03420,en,help me to notify of errors with payments,payment_issue,BLM
+bx-03421,en,help me informof errors with online payment,payment_issue,BLMZ
+bx-03426,en,I need to notify of troubles with payment,payment_issue,BLM
+bx-03434,en,can ya help me inform of a trouble with payment,payment_issue,BILQ
+bx-03455,en,can ya help me to solve a payment problem,payment_issue,BILQ
+bx-03456,en,help solving a problem with online payment,payment_issue,BL
+bx-03458,en,i want help to inform of errors with payments,payment_issue,BLMQ
+bx-03462,en,i dont know how to notify of troublse with payments,payment_issue,BLMQZ
+bx-03466,en,assistance to inform of a trouble with online payments,payment_issue,BLM
+bx-03468,en,i dont know how i can notify of an error with online payment,payment_issue,BLQ
+bx-03481,en,i do not know what to do toi inform of payment problems,payment_issue,BELMQZ
+bx-03496,en,I have to inform of a bloody payment issue,payment_issue,BLW
+bx-03509,en,where can I notify of troubles with payment?,payment_issue,BILM
+bx-03525,en,i need help to report a payment error,payment_issue,BLQ
+bx-03548,en,want assistance notifying of errors with payment,payment_issue,BLMQ
+bx-03551,en,can ya help me to notify of an error with online payment,payment_issue,BILQ
+bx-03553,en,help me notify of issues with online payments,payment_issue,BLM
+bx-03557,en,i want assistance to inform of problwms with payment,payment_issue,BLMQZ
+bx-03560,en,I need help informing of payment issues,payment_issue,BLM
+bx-03568,en,i have got to notify of an sisue with online payment,payment_issue,BLQZ
+bx-03574,en,I want help reporting payment problems,payment_issue,BLM
+bx-03582,en,help me solving a trouble with payment,payment_issue,BL
+bx-03585,en,I want to inform of problems with payment,payment_issue,BLM
+bx-03589,en,i need assistance to solve a problem with  payments,payment_issue,BLMQZ
+bx-03596,en,how to report problems with payment?,payment_issue,BILM
+bx-03597,en,can you help me solve errors with payments?,payment_issue,BILM
+bx-03598,en,i do not know whzt to do to inform of a problem with payment,payment_issue,BELQZ
+bx-03603,en,what do i have to do to see the status of purchase MX443254,track_order,BILQ
+bx-03605,en,where do i see the status of order MX576786,track_order,BILQ
+bx-03610,en,help locating purchase MX391773,track_order,BL
+bx-03618,en,see the eta of the purchase MX120324,track_order,BLQ
+bx-03620,en,were to check order MX665621 current status,track_order,BILQZ
+bx-03621,en,help to check the ETA of purchase MX154615,track_order,BL
+bx-03622,en,is it possible to check the ETA oif order MX466960,track_order,BILQZ
+bx-03627,en,help to check purchase MX783414 current status,track_order,BL
+bx-03637,en,i have to see order MX350132 current status i need help,track_order,BCLQ
+bx-03645,en,I can't check the ETA of the orfer MX833442,track_order,BNZ
+bx-03650,en,where do i see the eta of the order MX275939,track_order,BILQ
+bx-03651,en,ETA of purchase MX735324,track_order,BKLQ
+bx-03654,en,need assiwtance seeing the ETA of the order MX853252,track_order,BLQZ
+bx-03655,en,"I have got to locate order MX220096, can I get some help?",track_order,BCIL
+bx-03663,en,i need assistance seeing the eta of purchase MX427110,track_order,BLQ
+bx-03669,en,i have to check the ETA of order MX307963 ohw do i do it,track_order,BCILQZ
+bx-03676,en,seeing status of purchase MX206851,track_order,BKL
+bx-03678,en,track order MX910004,track_order,BK
+bx-03683,en,can uhelp me to check the ETA of purchase MX944657,track_order,BILQ
+bx-03696,en,I have got to check the status of purchase MX778998,track_order,BL
+bx-03704,en,help me check the eta of purchase MX554582,track_order,BLQ
+bx-03705,en,assistance to see the ETA of purchase MX479781,track_order,BLQ
+bx-03708,en,help me see purchase MX582071 status,track_order,BL
+bx-03709,en,i have to see the status of purchase MX841666 how do i do it,track_order,BCILQ
+bx-03717,en,can you show me the ETA of order MX745830?,track_order,BI
+bx-03719,en,wanna check order MX664315 status,track_order,BQ
+bx-03745,en,"I need to see the ETA of the purchase MX618317, help me",track_order,BCL
+bx-03751,en,how can i check purchase MX472060 current status,track_order,BILQ
+bx-03753,en,assistance to check the ETA of the purchase MX370902,track_order,BL
+bx-03758,en,how to see the status of order MX835244?,track_order,BIL
+bx-03801,en,help to seee the eta of purchase MX836996,track_order,BLQZ
+bx-03806,en,wanna locate uprchase MX341736 can i get some help,track_order,BCILQZ
+bx-03807,en,how to check purchase MX226516 status?,track_order,BIL
+bx-03810,en,can you show me the current status of order MX430876?,track_order,BIL
+bx-03816,en,need assistance to check purchase MX294143 status,track_order,BLQ
+bx-03821,en,I am trying to check purchase MX607719 current status,track_order,BL
+bx-03835,en,"I have to check purchase MX478411 status, I need assistance",track_order,BCL
+bx-03846,en,check purchase MX680238 statsu,track_order,BKLZ
+bx-03849,en,I can't see order MX232413 status,track_order,BLN
+bx-03852,en,i have to check the status of order MX614723,track_order,BQ
+bx-03857,en,wanna check the eta of order MX592198 how to do it,track_order,BCIQ
+bx-03860,en,"I have got to track purchase MX457256, how can I do it?",track_order,BCIL
+bx-03893,en,locating purchase MX647957,track_order,BKL
+bx-03896,en,want assistance to see order MX564226 syatus,track_order,BLQZ
+bx-03897,en,how can i see the status of purchase MX411797,track_order,BILQ
+bx-03900,en,I'm waiting for a rebate of 640 euros,track_refund,BLQ
+bx-03901,en,I expect a refund of 1179 euros,track_refund,B
+bx-03906,en,help me seeing if there are any updates on the reimbursement,track_refund,BLM
+bx-03911,en,"I need to see if there are any news on the refund, help me",track_refund,BCLM
+bx-03914,en,I want help to see my rebate current status,track_refund,BL
+bx-03923,en,"I want to check the goddamn rebate status, how to do it?",track_refund,BCILW
+bx-03924,en,tracking refund,track_refund,BK
+bx-03928,en,where can I check my compensation current status?,track_refund,BIL
+bx-03934,en,I'm waiting for a rebate of €440,track_refund,BLQ
+bx-03935,en,want help to check the restitution status,track_refund,BLQ
+bx-03948,en,I am waiting for a refund of €1296,track_refund,B
+bx-03963,en,i expecdt a refund of 181 euros,track_refund,BQZ
+bx-03964,en,"I expect a rebate of €336, was it processed",track_refund,BCL
+bx-03965,en,I do not know how I can check the status of my compensation,track_refund,BEL
+bx-03976,en,what do I need to do to see my compensation current status?,track_refund,BIL
+bx-03977,en,i dont know how i could track the rebate,track_refund,BLPQ
+bx-03979,en,help checking the status of the restitution,track_refund,BL
+bx-03995,en,I am waiting for a reimburswment of €20,track_refund,BLZ
+bx-04007,en,i cannot check if there is anything new on the reimbursement,track_refund,BELNQ
+bx-04008,en,I am waiting for an restitution of 937 euros,track_refund,BLZ
+bx-04015,en,I need to know if there is anything new on the restitution,track_refund,BL
+bx-04032,en,"I have got to check my reimbursement status, help me",track_refund,BCL
+bx-04037,en,I try to know if there is anything new on my compensation,track_refund,BL
+bx-04060,en,want help seeing the current status of my reimbursement,track_refund,BLQ
+bx-04067,en,I expect a reufnd of €160,track_refund,BZ
+bx-04071,en,i cannot check if there is anything new on the rebate,track_refund,BELNQ
+bx-04078,en,I need assistance seeing the compensation current status,track_refund,BL
+bx-04082,en,how do I know if there is anything new on my compensation?,track_refund,BIL
+bx-04097,en,can uhelp me see if there are any news on my refund,track_refund,BILMQ
+bx-04100,en,i expect a reimbursement of 1369 euros,track_refund,BLQ
+bx-04109,en,want assistance checking the restitution status,track_refund,BLQ
+bx-04120,en,I'm trying to see my refund current status,track_refund,BLQ
+bx-04124,en,can you help me to see the compensation current status?,track_refund,BIL
+bx-04127,en,i expect a refund of 1130 euros has it been processed,track_refund,BCILQ
+bx-04137,en,I expect a restitution of 1341 euros,track_refund,BL
+bx-04160,en,help me check if there is anything wrong with my refund,track_refund,B
+bx-04161,en,I am waiting for an rebate of €354,track_refund,BLZ
+bx-04163,en,I need assistance checking my compensation status,track_refund,BL
+bx-04171,en,I am waiting for a compensation of  €1180,track_refund,BLZ
+bx-04177,en,need help to check if there are any news on the restitution,track_refund,BLMQ
+bx-04178,en,I am waiting for a compensation of 974 euros,track_refund,BLZ
+bx-04184,en,i dont know what i have to do to track the restitution,track_refund,BLQ
+bx-04195,en,can you help me check if there are any news on my refund?,track_refund,BILM
+bx-04196,en,need assistance checking my refund current status,track_refund,BLQ
+bx-04198,en,I need to see if there are any updates on the rebate,track_refund,BLM
+bx-00003,es,¿es posible cancelar el pedido MX877572 ?,cancel_order,BIZ
+bx-00007,es,Necesito ayuda para cancelar el pedido MX334053,cancel_order,B
+bx-00020,es,necesito ayuda para cancelar la compra MX329258,cancel_order,BLQ
+bx-00036,es,Necesito ayuda para cancelar el pedido MX717889,cancel_order,B
+bx-00039,es,necsito ayuda para cancelar el pedido MX106814,cancel_order,BQZ
+bx-00048,es,como cancelo el pedido MX325772,cancel_order,BIQ
+bx-00050,es,cancelar compra00123842,cancel_order,BKLZ
+bx-00053,es,necesito ayuda para cancelarr el pedido MX207175,cancel_order,BQZ
+bx-00064,es,"Tengo que cancelar la compra MX145561, ¿me ayudáis?",cancel_order,BCIL
+bx-00086,es,"He comprado el mismo artículo dos veces, cancela el pedido MX403445",cancel_order,BCL
+bx-00088,es,Tengo una preguntaa sobre cancelar el pedido MX996865,cancel_order,BZ
+bx-00095,es,no se cmo cancelar el pedido MX974628,cancel_order,BQZ
+bx-00099,es,necesito ayuda para cancelar la compra MX488162,cancel_order,BLQ
+bx-00105,es,"Ya no quiero el pedido MX816751, me gustaría cancelarlo",cancel_order,BCLNP
+bx-00107,es,¿Qué tengo que hacer para cancelar la compra MX174870?,cancel_order,BIL
+bx-00119,es,he comprado algo y quiero cancelar el pedido MX821590,cancel_order,BCQ
+bx-00130,es,"He comprado varios artículos, ayúdame a cancelar el pedido MX133659",cancel_order,BCLM
+bx-00135,es,tengo problemas pra cancelar el pedido MX169403,cancel_order,BMQZ
+bx-00140,es,no puedo pagar estos producto como cancelo el pedido,cancel_order,BCEILNQZ
+bx-00149,es,"No puedo pagar la compra MX377746, ¿podría cancelarla?",cancel_order,BCILNP
+bx-00154,es,¿Qué tengo que hacer para cancelar el pedido MX665158?,cancel_order,BI
+bx-00173,es,Tengo un problema con la cancelacion de la comrpa MX267753,cancel_order,BLZ
+bx-00185,es,tengo problemas para cancelar la compra MX680099,cancel_order,BLMQ
+bx-00190,es,No sé qué tengo q hacer para cancelar el pedido MX814825,cancel_order,BEZ
+bx-00207,es,¿Podría ayudarme a cancelar la compra MX624902?,cancel_order,BILP
+bx-00212,es,No puedo pgar el pedido MX755674,cancel_order,BLNZ
+bx-00218,es,donde cancelo el pedido MX308573,cancel_order,BIQ
+bx-00221,es,¿Dónde podría cancelar la compra MX899550?,cancel_order,BILP
+bx-00241,es,nopuedo pagar el pedido MX189814 podría cancelarlo,cancel_order,BCEILNPQZ
+bx-00242,es,cancelación de pedido,cancel_order,BK
+bx-00256,es,ayuda para cancelar el pedido MX676510,cancel_order,B
+bx-00259,es,necesito ayuda para cancelar la compra MX653306,cancel_order,BLQ
+bx-00262,es,Necesito ayuda para cancelar el pedio MX543692,cancel_order,BZ
+bx-00266,es,No sé cómo cancelar la compra MX865388,cancel_order,BEL
+bx-00272,es,como cancelo la compra que hice,cancel_order,BILQ
+bx-00278,es,¿Me daría información sobre cómo cancelar pedidos?,cancel_order,BIMP
+bx-00281,es,no qiero el pedido MX359947 cancélalo,cancel_order,BCNQZ
+bx-00283,es,¿Dónde puedo cancelar el pedido MX167136?,cancel_order,BI
+bx-00284,es,Necesito ayuda para cancelar la comrpa MX454508,cancel_order,BLZ
+bx-00287,es,problema para cancelar la compra MX680828,cancel_order,BL
+bx-00290,es,no puedo pagar el pedido MX330914,cancel_order,BNQ
+bx-00295,es,sería posible cancelar la compra MX761759,cancel_order,BILPQ
+bx-00296,es,"He pedido un artículo, cancela la compra MX161733",cancel_order,BCL
+bx-00297,es,"He comprado varios artículos, ayuda para cancelar el pedido MX340062",cancel_order,BCLM
+bx-00298,es,no se como puedo cancelar la compra MX170674,cancel_order,BLQ
+bx-00302,es,ayúdame a cambiar un producto de la compra MX639131,change_order,BL
+bx-00306,es,tengo que cambiar unos putos productos del pedido MX608993,change_order,BLMQW
+bx-00315,es,Necesito cambiar unos artículos del pedido MX354801,change_order,BLM
+bx-00344,es,elimnar un producto de la compra MX299448,change_order,BLZ
+bx-00353,es,No puedo actualizar la compra MX179046,change_order,BELN
+bx-00354,es,No puedo editar la compra MX564656,change_order,BLN
+bx-00364,es,Estoy intentando editar el pedido MX197793,change_order,BLQ
+bx-00368,es,podría cambiar algo de la compra MX347861,change_order,BILPQ
+bx-00376,es,"Quiero cambiar un artículo del pedido MX272634, ¿cómo lo hago?",change_order,BCIL
+bx-00380,es,dame infromación sobre cómo actualizar el pedido MX378085,change_order,BLZ
+bx-00382,es,quiero ayuda para cambiar un artículo de la compra MX923267,change_order,BLQ
+bx-00385,es,corrigiendo el pedido MX543555,change_order,BL
+bx-00390,es,como cambio unos artículos del pedido MX794022,change_order,BIMQ
+bx-00391,es,ayuda para actualizar el pedido MX853305,change_order,BL
+bx-00394,es,"Tengo que corregir la compra MX299122, ¿me ayudas?",change_order,BCIL
+bx-00395,es,Quiero ayuda para editar la compra MX411120,change_order,BL
+bx-00403,es,modificar pedio00004587345,change_order,BLZ
+bx-00404,es,"Tengo que corregir el pedido MX428838, ¿me ayudas?",change_order,BCIL
+bx-00425,es,necesito ayuda para cambiar varios artículos de la compra MX697347,change_order,BLMQ
+bx-00429,es,me ayudas a quitar varios artículos del pedido MX141672,change_order,BILMQ
+bx-00438,es,¿Cómo cambio un producto del pedido MX373432?,change_order,BIL
+bx-00449,es,¿Podría cambiar algo del pedido MX414569?,change_order,BILP
+bx-00453,es,cambiando la compra MX176066,change_order,BL
+bx-00457,es,"Necesito cambiar un artículo de la compra MX751332, ayúdame",change_order,BCL
+bx-00458,es,necesito ayuda para eliminar un artículo del pedido MX690341,change_order,BLQ
+bx-00479,es,no puedo cambiar unos artículos del pedido MX946305,change_order,BMNQ
+bx-00483,es,cmo puedo añadir unos artículos al pedido MX800305,change_order,BIMQZ
+bx-00495,es,¿Puedo eliminar un puñetero artículo del pedido MX680097?,change_order,BILW
+bx-00501,es,problemas para corregir el pedido MX852470,change_order,BLM
+bx-00503,es,"Se me olvidó un producto en el pedido MX313487, ¿puedo añadirlo?",change_order,BCIL
+bx-00512,es,"Quiero añadir algo a la compra MX153266, ayúdame",change_order,BCL
+bx-00524,es,quiero ayuda para eliminar unos productos del pedido MX768061,change_order,BLMQ
+bx-00555,es,cambaindo el pedido MX361650,change_order,BZ
+bx-00562,es,añadir artículo al pedido MX750810,change_order,BKL
+bx-00563,es,necesito ayuda para elimnar un puto artículo del pedido MX885884,change_order,BLQWZ
+bx-00567,es,¿Cómo podría añadir unos puñeteros productos al pedido MX270395?,change_order,BILMPW
+bx-00576,es,necesito ayuda para cambiar un producto del pedido MX448321,change_order,BLQ
+bx-00577,es,"Tengo que cambiar unos artículos de la compra MX920391, ayúdame",change_order,BCLM
+bx-00578,es,ayuda para añadir varios puñeteros artículos al pedido MX531712,change_order,BLMW
+bx-00582,es,¿Cómo puedo eliminar unos productos de la compra MX870763 ?,change_order,BILMZ
+bx-00583,es,ayuda para editar el pedido MX950132,change_order,BL
+bx-00588,es,pregunta sobre cambiar la compra MX835343,change_order,BL
+bx-00591,es,¿Cómo añado unos artículos a la compra MX140605?,change_order,BILM
+bx-00592,es,Necesito quitar varios artículos de la compra MX593554,change_order,BLM
+bx-00597,es,necesito ayuda para eliminar un producto del pedido MX466643,change_order,BLQ
+bx-00605,es,tengo problemas para modificar mi dirección de entrega,change_shipping_address,BLMQ
+bx-00606,es,Me dan errores al intentar editar la dirección,change_shipping_address,BLM
+bx-00614,es,¿Me puedes ayudar a corregir mi dirección de entrega?,change_shipping_address,BIL
+bx-00618,es,Tengo un problema para cambiar la dirección de entrega,change_shipping_address,BL
+bx-00619,es,Tengo un problmea para editar mi dirección de envío,change_shipping_address,BLZ
+bx-00628,es,quiero ayuda para cambiar la dirección,change_shipping_address,BLQ
+bx-00631,es,necesito ayuda para modificar la dirección de envío,change_shipping_address,BLQ
+bx-00638,es,Necesito ayuda para modificar la dirección de envío,change_shipping_address,BL
+bx-00639,es,Quiero ayuda para cambiar mi dirección de entrega,change_shipping_address,BL
+bx-00642,es,ayuda para modificar mi puta dirección de envío,change_shipping_address,BLW
+bx-00646,es,Tengo que cambiar la dirección de entrgea,change_shipping_address,BLZ
+bx-00656,es,hay un probelma al intentar actualizar mi dirección de entrega,change_shipping_address,BLZ
+bx-00668,es,como puedo encontrar información sobre corregir la dirección,change_shipping_address,BILQ
+bx-00672,es,¿Dónde edito mi dirección de entrega?,change_shipping_address,BIL
+bx-00676,es,problema actualizando dirección,change_shipping_address,BKL
+bx-00687,es,No sé cómo podría cambiar mi dirección,change_shipping_address,BELP
+bx-00693,es,ayuda para actualizar mi dirección de envío,change_shipping_address,BL
+bx-00695,es,¿Cómo actualizo la dirección de envío?,change_shipping_address,BIL
+bx-00703,es,me ayudas a actualizar mi dirección de entrega,change_shipping_address,BILQ
+bx-00709,es,necesito ayuda para editar mi dirección de envio,change_shipping_address,BLQZ
+bx-00711,es,error editando dirección de envío,change_shipping_address,BKL
+bx-00712,es,"Quiero modificar la dirección, ¿cómo puedo hacerlo?",change_shipping_address,BCIL
+bx-00724,es,me cuentas cómo modificar la direccion de envío,change_shipping_address,BILQZ
+bx-00728,es,Elegí una dirección equivocada sin querer,change_shipping_address,BL
+bx-00741,es,quiero ayuda para actualizar mi dirección de envío,change_shipping_address,BLQ
+bx-00746,es,"He cambiado de domicilio, quiero editar la dirección",change_shipping_address,BCL
+bx-00768,es,Quiero ayuda para actualizar mi dirección de envío,change_shipping_address,BL
+bx-00771,es,tengo una pregunta sobre cómo actualizar la dirección,change_shipping_address,BLQ
+bx-00777,es,ayuda para modificar la dirección de entrega,change_shipping_address,BL
+bx-00782,es,hay un problema para corregir mi dirección de entrgea,change_shipping_address,BLZ
+bx-00784,es,¿Me puedes contar cómo se edita la dirección de envío?,change_shipping_address,BIL
+bx-00787,es,Me dan errores al corregir la dirección,change_shipping_address,BLM
+bx-00799,es,Intento editar mi dirección,change_shipping_address,BL
+bx-00800,es,Quiero ayuda para editar mi dirección,change_shipping_address,BLM
+bx-00802,es,Neceesito ayuda para editar la dirección,change_shipping_address,BLZ
+bx-00805,es,me dan errores al intentar modificar la dirección,change_shipping_address,BLMQ
+bx-00833,es,He puesto mal la dirección de envío sin querre,change_shipping_address,BLZ
+bx-00836,es,"la puñetera dirección de envío ha cambiado, ¿puedo corregirla?",change_shipping_address,BCILW
+bx-00839,es,cuéntame cómo se corrige la dirección de envío,change_shipping_address,BL
+bx-00841,es,Tengo un problema para editar la dirección,change_shipping_address,BL
+bx-00861,es,Quiero ayuda para cambiar la puñetera dirección de entrega,change_shipping_address,BLW
+bx-00863,es,"He puesto una dirección equivocada, ¿podría corregirla?",change_shipping_address,BCILP
+bx-00865,es,Quiero ayuda para cambiar mi dirección de entrega,change_shipping_address,BLM
+bx-00880,es,quiero ayuda para cambiar la dirección de envío,change_shipping_address,BLQ
+bx-00892,es,Quiero ayuda para cambiar mi dirección de envoí,change_shipping_address,BLMZ
+bx-00900,es,Tengo que ver qué opciones de pago hay disponibles,check_payment_methods,BL
+bx-00901,es,Intento ver la opciones de pago aceptadas,check_payment_methods,BLZ
+bx-00903,es,dime vuestras opciones de pago admitdas,check_payment_methods,BLQZ
+bx-00912,es,"Quiero ver qué puñeteros métodos de pago se admiten, ayúdame",check_payment_methods,BCLW
+bx-00916,es,quiero ayuda para ver qué métodos depago se admiten,check_payment_methods,BLQZ
+bx-00945,es,Necesito ayuda para ver qué métodos de pago hay disponibles,check_payment_methods,BL
+bx-00948,es,¿Dónde puedo ver vuestras opcioness de pago aceptadas?,check_payment_methods,BILZ
+bx-00950,es,ayúdame a ver qué opciones de pago aceptáis,check_payment_methods,BL
+bx-00956,es,quiero ayuda para ver vuestras formas de pagoadmitidas,check_payment_methods,BLQZ
+bx-00958,es,"Necesito ver las opciones de pago admitidas, ¿me ayudas?",check_payment_methods,BCIL
+bx-00966,es,ver vuestros métodos de pago,check_payment_methods,BL
+bx-00991,es,¿Me puedes ayudar a consultar qué opciones de pago acepatáis?,check_payment_methods,BILZ
+bx-00997,es,No sé cómo ver los métodos de pago aceptados,check_payment_methods,BEL
+bx-01016,es,me ayudas a consultar qué métodos de pago aceptáis,check_payment_methods,BIQ
+bx-01026,es,me ayudas a ver los métodos de pago admitidos,check_payment_methods,BILQZ
+bx-01027,es,No sé cómo ver vuestras opciones de pago admitidas,check_payment_methods,BL
+bx-01034,es,No sé cómo podría ver vuestras formas de pago,check_payment_methods,BLP
+bx-01051,es,Intento ver vuestros métodos de pago disponbles,check_payment_methods,BLZ
+bx-01065,es,¿Cómo puedo ver las formas de pago aceptadass?,check_payment_methods,BILZ
+bx-01066,es,quiero ayuda para consultar qué métodos de pagto aceptáis,check_payment_methods,BQZ
+bx-01071,es,Estoy intentando consultar las formas de pago aceptadas,check_payment_methods,BL
+bx-01076,es,No sé cómo ver los métodos de pago aceptados,check_payment_methods,BL
+bx-01087,es,"Necesito ver vuestras formas de pago, ¿cómo puedo hacerlo?",check_payment_methods,BCIL
+bx-01092,es,Tengo que ver qué métodos de pago acpetáis,check_payment_methods,BLZ
+bx-01097,es,ayúdame a consultar vuestras opciones de pago admitidas,check_payment_methods,BLQ
+bx-01117,es,No sé cómo puedo ver las opciones de pago aceptadas,check_payment_methods,BEL
+bx-01119,es,No sé cómo podría ver las formas de pago admitidas,check_payment_methods,BLP
+bx-01123,es,necesito ayuda para ver vuestros putos métodos de pago,check_payment_methods,BLQW
+bx-01124,es,Quiero ayuda para ver vuestras formas de pago disponibles,check_payment_methods,BL
+bx-01133,es,Necesito ayuda para consultar las formas de pago admitidas,check_payment_methods,BL
+bx-01134,es,quiero ayuda para ver los métodos de pago aceptados,check_payment_methods,BLQ
+bx-01135,es,quiero ayuda para consultar vuestras opciones de pago aceptadas,check_payment_methods,BLQ
+bx-01141,es,Estoy intentando consultar vuestras opciones de pago acpetadas,check_payment_methods,BLQZ
+bx-01150,es,"Tengo que ver las opciones de pago, ¿cómo puedo hacerlo?",check_payment_methods,BCIL
+bx-01155,es,Quiero ver qué opciones de pago hay disponibls,check_payment_methods,BLZ
+bx-01157,es,Necesito ayuda para ver las opciones de pagoo aceptadas,check_payment_methods,BLZ
+bx-01160,es,¿Qué tengo que hacer para ver qué opciones de pago aceptáis?,check_payment_methods,BIL
+bx-01161,es,consultar métodos de pago aceptadoss,check_payment_methods,BKLZ
+bx-01163,es,Quiero ayuda para ver las opciones de pagoo aceptadas,check_payment_methods,BLZ
+bx-01171,es,quiero ayuda para ver qué métodos de pago se admiten,check_payment_methods,BLQ
+bx-01183,es,quiero auyda para ver vuestras opciones de pago,check_payment_methods,BLQZ
+bx-01186,es,consultar las opciones de pago,check_payment_methods,BL
+bx-01187,es,Quiero ayuda para ver vuestras formas de pago disponibles,check_payment_methods,BL
+bx-01189,es,Estoy intentando ver qué opciones de pago hay disponibles,check_payment_methods,BL
+bx-01192,es,ayúdame a ver vuestros métodos de pago disponibles,check_payment_methods,BL
+bx-01202,es,ayúdame a ver en qué casos puedo pedir un reembolso,check_refund_policy,BLQ
+bx-01210,es,necesito ayuda para consultar vuestra política de reembolsos,check_refund_policy,BLQ
+bx-01211,es,ayúdame a consultar en qué casos puedo pedir reembolsos,check_refund_policy,BQ
+bx-01220,es,Quiero ayuda para ver en qué situaciones puedo pedir reembolsos,check_refund_policy,BL
+bx-01226,es,Intento consultar vuestra puñetera garantía de devolución del dinero,check_refund_policy,BLW
+bx-01227,es,mostrar garantía de devolución del dinero,check_refund_policy,BKL
+bx-01244,es,que tengo que hacer para consultar  vuestra puñetera política de reembolsos,check_refund_policy,BILQWZ
+bx-01249,es,Tengo que ver en qué casos puedo pedir que me reembolsen,check_refund_policy,BL
+bx-01251,es,Necesito ayuda para ver en qué casos puedo pedir que me reembolsen,check_refund_policy,BL
+bx-01252,es,ayúdame a ver en qué situaciones puedo pedir que me reembolsen,check_refund_policy,BLQ
+bx-01259,es,Estoy intentando ver en qué casos puedo pedir reembolsos,check_refund_policy,BLQ
+bx-01267,es,¿Qué tengo que hacer para consultar vuestra política de reembolsos?,check_refund_policy,BIL
+bx-01269,es,Quiero consultar en qué situaciones pueod pedir un reembolso,check_refund_policy,BLZ
+bx-01271,es,quiero ayuda para ver vuestra garantía de devolución del dinero,check_refund_policy,BLQ
+bx-01287,es,Necesito ayuda para ver cuánto tardan los reembolsos,check_refund_policy,BL
+bx-01288,es,ayúdame a consultar en qué casos puedo pedir  reembolsoss,check_refund_policy,BLZ
+bx-01313,es,Necesito ver en qué situaciones puedo pedir que me reembolsen,check_refund_policy,BL
+bx-01320,es,quiero ayuda para ver en qué casos puedo pedir un reembolso,check_refund_policy,BLQ
+bx-01322,es,necesito ver en qué situaciones puedo pedir que me reembolsen,check_refund_policy,BLQ
+bx-01323,es,¿Cuánto tardan los reembolsos?,check_refund_policy,BI
+bx-01326,es,ayúdame a ver en qué casos puedo pedir un reembolso,check_refund_policy,BL
+bx-01328,es,ayuda para consultar vuestra política de reembolsoss,check_refund_policy,BQZ
+bx-01334,es,quiero ayuda para ver en qué casos puedo pedir un reembolso,check_refund_policy,BLQ
+bx-01351,es,quiero ayuda para ver en qué casos puedo pedir reembolsos,check_refund_policy,BLQ
+bx-01356,es,"Necesito ver vuestra política de reembolsos, ¿cómo lo hago?",check_refund_policy,BCIL
+bx-01364,es,"Tengo que ver vuestra política de reembolsos, ¿me ayudaría?",check_refund_policy,BCILP
+bx-01379,es,ayuda para ver en qué casos puedo pedir reembolsos,check_refund_policy,BL
+bx-01384,es,ayúdame a consultar en qué cassos puedo pedir que me devuelvan el dinero,check_refund_policy,BLQZ
+bx-01388,es,ayúdame a ver en qué situaciones puedopedir que me reembolsen,check_refund_policy,BLQZ
+bx-01406,es,Necesito ver en qué situaciones puedo pedir que me reembolsen,check_refund_policy,BL
+bx-01413,es,quiero ayuda para ver en qué casos puedo pedir reembolsos,check_refund_policy,BLQ
+bx-01423,es,necesito ayuda para consultar vuestra política de reembolsos,check_refund_policy,BQ
+bx-01425,es,ayda para ver vuestra garantía de devolución del dinero,check_refund_policy,BLQZ
+bx-01439,es,ayúdame a ver en qué casos puedo pedir que me devuelvan el dinero,check_refund_policy,BLQ
+bx-01443,es,quiero ayuda para ver en qué casos puedo pedir un reembolso,check_refund_policy,BLQ
+bx-01456,es,enséñame cuánto tardan los reembolsos,check_refund_policy,B
+bx-01458,es,ayúdamea consultar vuestra política de reembolsos,check_refund_policy,BZ
+bx-01464,es,consultar cuánto suelen tardar los reembolsoss,check_refund_policy,BLZ
+bx-01471,es,ayúdame a ver en qué situaciones puedo pedir que me reembolsen,check_refund_policy,BL
+bx-01474,es,consultar vuestra garantía de devolución del dinero,check_refund_policy,BKLQ
+bx-01477,es,quiero ver en qué casos puedo pedir un reembolso,check_refund_policy,BLQ
+bx-01482,es,¿Podría enseñarme en qué situaciones puedo pedir reembolsos?,check_refund_policy,BILP
+bx-01485,es,quiero ayuda para consultar cuánto tardan los reembolsos,check_refund_policy,BQ
+bx-01494,es,ayuda para consultar en quécasos puedo pedir que me devuelvan el dinero,check_refund_policy,BLZ
+bx-01497,es,ayúdame a ver en qué casos puedo pedir un reembolso,check_refund_policy,BL
+bx-01500,es,¿Puedo poner una reclamación de consumo contra vuestra empresa?,complaint,BIL
+bx-01517,es,Tengo que poner una queja contra vuestra empresa,complaint,BL
+bx-01522,es,donde presento un reclamación de cliente contra vuestra empresa,complaint,BILQZ
+bx-01524,es,mi experiencia con vosotros ha sido mala quiero poner una puta reclamación,complaint,BCLQW
+bx-01527,es,¿Me puedes ayudar a presentar una reclamación de cliente?,complaint,BIL
+bx-01535,es,necesito ayuda para presentar una puñetera reclamación contra vuestra empresa,complaint,BLQW
+bx-01539,es,no se como poner una reclamación contra vuestra empresa,complaint,BLQ
+bx-01552,es,Quiero ayuda para presentar una reclamación de cliente,complaint,BL
+bx-01564,es,ayúdame a presentar una queja de clinete contra vuestra empresa,complaint,BLQZ
+bx-01587,es,mi experiencia con vuestra marca fue horrible pon una reclamación,complaint,BCLQ
+bx-01588,es,¿Podría poner una puñetera reclamación?,complaint,BILPW
+bx-01595,es,Intento presentar una queja contra vuestra empresa,complaint,BL
+bx-01596,es,ayúdame a presentar una queja de consumo contra vuestra emprsa,complaint,BLZ
+bx-01606,es,queja contra vuestra empresa,complaint,BLQ
+bx-01607,es,como presentouna queja de cliente,complaint,BILQZ
+bx-01620,es,"No estoy contento con vuestro trabajo, ayuda para presentar una reclamación",complaint,BCEL
+bx-01623,es,quiero ayuda para presentar una reclamación,complaint,BLQ
+bx-01628,es,No sé qué tengo que hacer para poner una reclamación,complaint,BEL
+bx-01629,es,¿Se puede presentar una queja contra vuestra empresa?,complaint,BIL
+bx-01632,es,quiero ayuda para presentar una reclamacón de consumo contra vuestra empresa,complaint,BLQZ
+bx-01636,es,Tengo que presentar una queja contra vuestra empresa,complaint,BL
+bx-01640,es,poner reclamación de cliente contra vuestra empresa,complaint,BKL
+bx-01644,es,"No estoy contento con vuestro servicio, ayuda para poner una reclamación",complaint,BCL
+bx-01647,es,Quiero ayuda para presentar una reclamación,complaint,BL
+bx-01653,es,¿Cómo puedo poner una reclamación de consumo contra vuestra empresa?,complaint,BIL
+bx-01654,es,donde pongo una queja de cliente contra vuestra empresa,complaint,BILQ
+bx-01656,es,tengo que presentar una queja contra vuestra empresa,complaint,BLQ
+bx-01657,es,¿Cómo presento una reclamación contra vuestra empresa?,complaint,BIL
+bx-01666,es,me ayudas a presentar una reclamacióm contra vuestra empresa,complaint,BILQZ
+bx-01680,es,quiero ayuda para poner una reclamación de consumo,complaint,BLQ
+bx-01685,es,Quiero ayuda para poner una reclamación de cliente contra vuestra emprsa,complaint,BLZ
+bx-01688,es,¿Me puedes ayudar a presentar una reclamación de cliente?,complaint,BIL
+bx-01692,es,no sé qué hacer para poner una reclamación contra vuestra empresa,complaint,BELQ
+bx-01702,es,¿Dónde puedo poner una reclamación de cliente?,complaint,BIL
+bx-01707,es,¿Podría ayudarme a presentar una reclamación?,complaint,BILP
+bx-01722,es,No sé qué tengo que hacer para poner una reclamación,complaint,BEL
+bx-01723,es,tengo que presentar una reclamación de consumo contra vuestra emrpesa,complaint,BLQZ
+bx-01731,es,ayuda para presentar una reclamación de cliente contra vuestra empresaa,complaint,BLQZ
+bx-01740,es,¿Dónde presento un reclamación de cliente contra vuestra empresa?,complaint,BILZ
+bx-01756,es,Tengo que poner una queja contra vuestra empresa,complaint,BL
+bx-01760,es,"mi experiencia con vuestra marca fue malísima, presenta una queja",complaint,BCL
+bx-01761,es,No sé cómo puedo poner una reclamación,complaint,BEL
+bx-01785,es,ayúdame a presentar una reclamación de cliente,complaint,BL
+bx-01797,es,necesito ayuda para presentar una reclamación de consumoo,complaint,BLQZ
+bx-01799,es,ayúdame a presentar una reclamación de cliente,complaint,BL
+bx-01805,es,Quiero ayuda para chatear con un operador,contact_human_agent,BL
+bx-01807,es,No sé qué tengo que hacer para hablar con una persona,contact_human_agent,BEL
+bx-01811,es,"No entiendo nada de lo que dices, contacta con un agente",contact_human_agent,BCEL
+bx-01816,es,"No te entiendo, ¿me ayudas a hablar con un agente?",contact_human_agent,BCIL
+bx-01822,es,no se q tengo que hacer para contactar con una persona,contact_human_agent,BLQZ
+bx-01824,es,puedo chatear con una persona,contact_human_agent,BILQ
+bx-01825,es,Intento hablar con un agente,contact_human_agent,BL
+bx-01829,es,intento hablar con un agente,contact_human_agent,BLQ
+bx-01839,es,¿Puedo hablar con una persona?,contact_human_agent,BIL
+bx-01846,es,¿Puedo contactar con una persona?,contact_human_agent,BIL
+bx-01851,es,Necesito ayuda para hablar con alguienn,contact_human_agent,BLZ
+bx-01861,es,no sé cmo hablar con alguien,contact_human_agent,BELQZ
+bx-01868,es,¿Se puede chatear con un operador?,contact_human_agent,BIL
+bx-01876,es,"No te entiendo, ayuda para hablar con un agente",contact_human_agent,BCL
+bx-01881,es,no puedo chatera con nadie,contact_human_agent,BLQZ
+bx-01889,es,"no me estás ayudando, ¿cómo puedo chatear con un agente?",contact_human_agent,BCEIL
+bx-01890,es,Quieroo contactar con un operador,contact_human_agent,BLZ
+bx-01910,es,no sé qué tengo que hacer para hablar con una persona,contact_human_agent,BELQ
+bx-01916,es,Tengo que hablar con un agente,contact_human_agent,B
+bx-01920,es,no se que hacer para chatear con una persona,contact_human_agent,BLQ
+bx-01923,es,no sé qué tengo que hacer para hablar con una persona,contact_human_agent,BELQ
+bx-01926,es,Tengo q hablar con un agente en directo,contact_human_agent,BLZ
+bx-01932,es,necesito ayuda para hablar con una persona,contact_human_agent,BLQ
+bx-01933,es,ayúdame a hablar con un agente,contact_human_agent,BL
+bx-01941,es,no se que hacer para chatear con un puto agente,contact_human_agent,BLQW
+bx-01943,es,No sé qué tengo q hacer para hablar con un agente,contact_human_agent,BELZ
+bx-01945,es,Necesito ayuda para hablar con una persona,contact_human_agent,BL
+bx-01962,es,¿Qué tengo que hacer para contatar con un agente?,contact_human_agent,BILZ
+bx-01975,es,ayuda para hablar con un operador,contact_human_agent,BL
+bx-01978,es,¿Puedo hablar con alguien?,contact_human_agent,BIL
+bx-01990,es,¿Podría contactar con un operador?,contact_human_agent,BILP
+bx-01992,es,No sé qué tengo que hacer para hablar con una persona,contact_human_agent,BL
+bx-02017,es,Quiero contactar con un operador,contact_human_agent,BL
+bx-02022,es,"No te entiendo, necesito hablar con una persona",contact_human_agent,BCL
+bx-02036,es,No sé qué tengo que hacer para chatear con alguien,contact_human_agent,BEL
+bx-02037,es,no se como hablar con un agente,contact_human_agent,BLQ
+bx-02053,es,intento hablar con un agente,contact_human_agent,BLQ
+bx-02060,es,ayúdame a hablar con un agente,contact_human_agent,BL
+bx-02061,es,¿Se puede hablar con un puñetero agente?,contact_human_agent,BILW
+bx-02069,es,¿Se puede hablar con unn operador?,contact_human_agent,BILZ
+bx-02072,es,Quiero contactar con una persona,contact_human_agent,BL
+bx-02083,es,necesito ayuda para hablar con una persona,contact_human_agent,BLQ
+bx-02089,es,"no me estás ayudando nada, tengo que hablar con alguien",contact_human_agent,BCEL
+bx-02090,es,Necesito ayuda para hablar con una persona,contact_human_agent,BL
+bx-02098,es,¿Me puedes ayudar a contactar con alguien?,contact_human_agent,BIL
+bx-02115,es,¿Dónde puedo ver qué opciones de envío tengo?,delivery_options,BILM
+bx-02118,es,¿Puedo hacer un pedido desde Canarias?,delivery_options,BIS
+bx-02120,es,¿Podría enseñarme qué opciones de envío hay?,delivery_options,BILMP
+bx-02122,es,quiero ver qué métodos de envío puedo elegir como lo hago,delivery_options,BCILMQ
+bx-02125,es,mostrar los métodos de envío disponibles,delivery_options,BL
+bx-02132,es,ayúdame a ver las putas opciones de entrega,delivery_options,BLW
+bx-02150,es,"Quiero consultar las opciones de envío, ayúdame",delivery_options,BCL
+bx-02151,es,ayúdame a consultar qué opciones de entrega ofrecéis,delivery_options,BM
+bx-02153,es,¿Dónde veo qué métodos de entrega hay?,delivery_options,BILM
+bx-02156,es,mostrar los métodos de envío disponibles,delivery_options,BL
+bx-02183,es,enviáis aJapón,delivery_options,BILQSZ
+bx-02186,es,¿Dónde veo qué putos métodos de envío hay?,delivery_options,BILMW
+bx-02189,es,"Tengo que ver qué opciones de envío ofrecéis, necesito ayuda",delivery_options,BCLM
+bx-02198,es,"Quiero ver qué opciones de envío tengo, ¿cómo lo hago?",delivery_options,BCILM
+bx-02224,es,consultando los métodos de envío disponibles,delivery_options,BL
+bx-02228,es,No sé cómo puedo ver los métodos de envío,delivery_options,BEL
+bx-02229,es,necesito ayuda para ver qué opciones de envío puedo elegir,delivery_options,BLMQ
+bx-02231,es,ayúdame a consultar qué métodos de envío hay disponibles,delivery_options,BLM
+bx-02232,es,Me gustaría consultar las opciones de envío,delivery_options,BLP
+bx-02244,es,Quiero ayuda para consultar los puñeteros métodos de envío,delivery_options,BLW
+bx-02250,es,¿Dónde veo qué métodos de entrega hay?,delivery_options,BILM
+bx-02252,es,¿Cómo consulto las opciones de entrega?,delivery_options,BI
+bx-02254,es,no se como puedo ver las opciones de envío,delivery_options,BLQ
+bx-02255,es,No sé qué tengo que hacer para ver las opciones de entrega,delivery_options,BL
+bx-02264,es,¿Me puedes ayudar a consultar las opciones de envío?,delivery_options,BIL
+bx-02268,es,"Quiero ver qué opciones de envío puedo elegir, ayúdame",delivery_options,BCLM
+bx-02281,es,No sé qué hacer para ver las opciones de entrega,delivery_options,BL
+bx-02294,es,"Estoy buscando las opciones de entrega, ¿me ayudas?",delivery_options,BCEI
+bx-02301,es,¿Me puedes ayudar a consultar qué métodos de envío hay?,delivery_options,BILM
+bx-02309,es,Necesito ayuda para ver qué opciones de envío ofrecéis,delivery_options,BLM
+bx-02314,es,"Quiero ver qué opciones de envío puedo elegir, ayúdame",delivery_options,BCLM
+bx-02329,es,"Quiero consultar los métodos de envío, ¿cómo puedo hacerlo?",delivery_options,BCIL
+bx-02334,es,ayúdame a ver qué opciones de envío hay disponibles,delivery_options,BLM
+bx-02341,es,necesito ver las opciones de envío ayúdame,delivery_options,BCLQ
+bx-02342,es,Necesito ayuda para consultar las opciones de envío,delivery_options,BL
+bx-02357,es,tengo que ver los métodos de entrega como lo hago,delivery_options,BCILQ
+bx-02376,es,no sé qué hacer para ver las opciones de envío,delivery_options,BELQ
+bx-02381,es,¿Podría contarme las opciones de envío?,delivery_options,BILP
+bx-02382,es,ayúdame a ver qué métodos de entrega puedo elegir,delivery_options,BLM
+bx-02383,es,donde consulto las opciones de envío,delivery_options,BILQ
+bx-02384,es,No sé cómo consultar qué métodos de envío ofrecéis,delivery_options,BLM
+bx-02390,es,ayuda para ver qué opciones de entrega ofrecéis,delivery_options,BLM
+bx-02392,es,"Quiero ver qué opciones de envío tengo, ¿cómo lo hago?",delivery_options,BCILM
+bx-02394,es,consultar los métodos de entrega disponibles,delivery_options,BL
+bx-02398,es,No sé cómo puedo consultar qué opciones de envío ofrecéis,delivery_options,BLM
+bx-02405,es,Tengo que consultar cuándo va a llegar mi producto,delivery_period,BL
+bx-02412,es,¿Cómo veo cuánto tarda en llegar mi envío?,delivery_period,BIL
+bx-02425,es,"Quiero ver cuánto tarda el envío, ¿cómo puedo hacerlo?",delivery_period,BCIL
+bx-02439,es,Llamo para ver cuánto tarda el envío,delivery_period,BL
+bx-02441,es,tengo que consultar cuándo va a llegar mi envío,delivery_period,BLQ
+bx-02442,es,donde podría ver cuándo va a llegar mi pedido,delivery_period,BILPQ
+bx-02444,es,"Quiero ver cuándo llegará mi producto, ¿cómo puedo hacerlo?",delivery_period,BCIL
+bx-02453,es,Necesito ver cuándo puedo esperar mi envío,delivery_period,BL
+bx-02462,es,Estoy intentando consultar cuándo puedo esperar el puñetero envío,delivery_period,BLW
+bx-02463,es,como consulto cuándo puedo esperar el artículo,delivery_period,BIQ
+bx-02468,es,necesito ayuda para consultar cuándo puedo esperar mi artículo,delivery_period,BLQ
+bx-02477,es,Necesito consultar cuánto tarda en llegar la entrega,delivery_period,BL
+bx-02502,es,Necesito ver cuándo llegará mi producto,delivery_period,BL
+bx-02505,es,¿Me puedes enseñar cuándo puedo esperar mi paquete?,delivery_period,BIL
+bx-02508,es,cuál es el plazo de entrega de este pedido,delivery_period,BIQ
+bx-02509,es,ayúdame a consultar cuándo puedo esperar mi pedido,delivery_period,BL
+bx-02513,es,"Quiero ver cuándo puedo esperar el paquete, necesito ayuda",delivery_period,BCL
+bx-02516,es,plazo de entrega,delivery_period,BK
+bx-02524,es,"Tengo que ver cuándo llegará mi artículo, ¿cómo lo hago?",delivery_period,BCIL
+bx-02526,es,¿Me puedes ayudar a ver cuándo puedo esperar el producto?,delivery_period,BIL
+bx-02540,es,ayúdame a ver cuánto tarda en llegar mi puñetero pedido,delivery_period,BLW
+bx-02545,es,ayuda para ver cuándo puedo esperar mi pedido,delivery_period,BL
+bx-02552,es,no se como consultar cuándo va a llegar mi producto,delivery_period,BLQ
+bx-02553,es,¿Cómo puedo ver cuándo va a llegar mi artículo?,delivery_period,BIL
+bx-02554,es,intento vercuánto tarda en llegar mi paquete,delivery_period,BLQZ
+bx-02560,es,¿Dónde veo cuádno va a llegar mi entrega?,delivery_period,BILZ
+bx-02563,es,¿Dónde veo cuánto tarda en llegar la compra?,delivery_period,BIL
+bx-02588,es,Tengo que ver cuándo puedo esperar mi artículo,delivery_period,BL
+bx-02594,es,"Necesito ver cuándo llegará mi paquete, ¿cómo lo hago?",delivery_period,BCIL
+bx-02595,es,¿Qué tengo que hacer para consultarcuándo puedo esperar mi pedido?,delivery_period,BILZ
+bx-02596,es,tengo q consultar cuándo llegará mi compra,delivery_period,BLQZ
+bx-02598,es,Quiero ayuda para consultar cuándo va a llegar mi envío,delivery_period,BL
+bx-02601,es,como puedo ver cuánto tarda en llegar mi compra,delivery_period,BILQ
+bx-02603,es,necesito ayuda para ver cuándo puedo esperar mi artículo,delivery_period,BLQ
+bx-02632,es,ayuda para ver cuánto tarda en llegar mi artículo,delivery_period,BL
+bx-02639,es,Intento ver cuándo puedo esperar el paquete,delivery_period,BL
+bx-02645,es,"Tengo que ver cuándo puedo esperar mi producto, ayúdame",delivery_period,BCL
+bx-02648,es,quiero ver cuándo puedo esperar mi paquete como puedo hacerlo,delivery_period,BCILQ
+bx-02650,es,"Estoy intentando encontrar los plazos de envío, ¿podría ayudarme?",delivery_period,BCEILP
+bx-02655,es,ayuda para ver cuánto tarda en llegar mi paquete,delivery_period,BL
+bx-02668,es,Estoy intentando ver cuándo llegará mi compra,delivery_period,BL
+bx-02669,es,¿Dónde consulto cuándo puedo esperar mi producto ?,delivery_period,BILZ
+bx-02683,es,Intento ver cuándo puedo esperar mi paquete,delivery_period,BL
+bx-02697,es,como veo cuándo llegará mi compra,delivery_period,BILQ
+bx-02699,es,Quiero información sobre el puto plazo de entrgea,delivery_period,BMWZ
+bx-02701,es,Llamo para conseguir mis putas facturas de Emma,get_invoice,BLMW
+bx-02704,es,no se que tengo que hacer para descargar la factura #12588,get_invoice,BLQ
+bx-02708,es,no se  que tengo que hacer para descargar la factura #12588,get_invoice,BLQZ
+bx-02713,es,enviadme la factura #85632,get_invoice,BKL
+bx-02716,es,No sé qué hacer para descargr la factura #12588,get_invoice,BLZ
+bx-02718,es,necesito conseguir mi factura #12588,get_invoice,BLQ
+bx-02743,es,no se que tengo que hacer para descargar la factura #85632,get_invoice,BLQ
+bx-02745,es,Estoy intentando descargar la factura #85632,get_invoice,BLQ
+bx-02749,es,he perdido la factura de Ana enviádmela,get_invoice,BCLQ
+bx-02756,es,No sé qué tengo que hacer para conseguir la factura #85632,get_invoice,BEL
+bx-02765,es,No sé qué tengo que hacer para descargar mi factura #12588,get_invoice,BL
+bx-02770,es,me ayudas a conseguir mi factura de James,get_invoice,BILQ
+bx-02773,es,"Necesito descargar mi factura #12588, ¿me ayudas?",get_invoice,BCIL
+bx-02776,es,No sé qué hacer para conseguir la factura #37777,get_invoice,BE
+bx-02781,es,ayuda para conseguir mis facturas de Lucía,get_invoice,BLM
+bx-02790,es,podría conseguir la puñetera factura de Laura,get_invoice,BIPQW
+bx-02791,es,ayuda para descragar la factura de Laura,get_invoice,BLZ
+bx-02796,es,quiero conseguir mi factura de Emma,get_invoice,BLQ
+bx-02815,es,no sé qué tengo que hacer para  conseguir la factura #85632,get_invoice,BEQZ
+bx-02817,es,¿Qué tengo que hacer para descargar la factura #12588?,get_invoice,BIL
+bx-02827,es,No sé cómo descargar la factura #12588,get_invoice,BEL
+bx-02837,es,¿Ccómo consigo las facturas de Laura?,get_invoice,BIMZ
+bx-02848,es,tengo que descargar mis facturas de las 7 últimas semanas necesito ayuda,get_invoice,BCLMQ
+bx-02854,es,no se que tengo que hacer para descargar mi factura #37777,get_invoice,BLQ
+bx-02858,es,¿Me puedes ayudar a descargar la factura #12588?,get_invoice,BIL
+bx-02867,es,tengo que descargar la factura #85632 como lo hago,get_invoice,BCILQ
+bx-02875,es,¿Puedo conseguir mi factura #12588?,get_invoice,BIL
+bx-02877,es,necesito conseguir la facturade Javier me ayuda alguien,get_invoice,BCIQZ
+bx-02879,es,No sé qué tengo que hacer para descargar la factura #37777,get_invoice,BL
+bx-02881,es,No sé qué tengo que hacer para conseguir la factura #85632,get_invoice,BL
+bx-02887,es,"Quiero conseguir mis facturas de David, ¿cómo puedo hacerlo?",get_invoice,BCILM
+bx-02888,es,quiero descragar mi factura de Laura,get_invoice,BLQZ
+bx-02889,es,No sé qué hacer para descargar la factura #12588,get_invoice,BEL
+bx-02894,es,Llamo para conseguir las facturas de Sarah,get_invoice,BLM
+bx-02913,es,¿Cómo descargo la factura de Marta?,get_invoice,BIL
+bx-02917,es,Necesito ayuda para descargar mi factura de Thomas,get_invoice,BL
+bx-02931,es,necesito descargar mi factura #37777 me ayudarías,get_invoice,BCILPQ
+bx-02933,es,"Tengo que descargar la factura #85632, ayúdame",get_invoice,BCL
+bx-02966,es,tengo que descargar mi factura #12588 como lo hago,get_invoice,BCILQ
+bx-02968,es,consiguiendo facturas,get_invoice,BKM
+bx-02977,es,¿Se puede descargar la factura #12588?,get_invoice,BIL
+bx-02983,es,no sé cómo descargar mi factura de Lucía,get_invoice,BELQ
+bx-02985,es,"Tengo que descargar la factura #37777, ¿cómo puedo hacerlo?",get_invoice,BCIL
+bx-02991,es,ayuda para conseguir la factura #00108,get_invoice,BL
+bx-02998,es,consiguiendo factura de hace cinco meses,get_invoice,BKM
+bx-03000,es,tengo que pedir reemblosos,get_refund,BLMQZ
+bx-03005,es,he pagado 873 € por un artículo ayúdame a recibir una compensación,get_refund,BCELMQV
+bx-03018,es,necesito ayuda para conseguir reembolsos,get_refund,BLMQ
+bx-03019,es,¿Qué tengo que hacer para conseguir reembolsos?,get_refund,BILM
+bx-03026,es,ayuda para reclamar reembolsos,get_refund,BLM
+bx-03062,es,necesito ayuda paar conseguir putas compensaciones,get_refund,BLMQWZ
+bx-03069,es,¿Cómo puedo conseguir reembolsos de mi dinero?,get_refund,BIM
+bx-03074,es,como puedo conseguir un reembolso,get_refund,BIQ
+bx-03083,es,necesito ayuda para pedir reembolsos de mi dinero,get_refund,BLMQ
+bx-03085,es,"He pagado 1009 € por un producto, ¿se puede conseguir un reembolso?",get_refund,BCIM
+bx-03089,es,ayuda para conseguir una compensación de mi dinero,get_refund,BL
+bx-03097,es,no sé cómo puedo pedir un reembolso de mi dinero,get_refund,BELQ
+bx-03100,es,¿Dónde pido reembolsos del dinero ?,get_refund,BILMZ
+bx-03105,es,cuánto falta para que reciba un reembolso,get_refund,BILQ
+bx-03108,es,cuándo  voy a recibir mi reembolso del dinero,get_refund,BILQZ
+bx-03116,es,¿Dónde puedo conseguir un reembolso?,get_refund,BIL
+bx-03135,es,no se que tengo que hacer para pedir reembolsos,get_refund,BLMQ
+bx-03137,es,No sé qué hacer para conseguir compensaciones de mi dinero,get_refund,BELM
+bx-03139,es,quiero ayuda para conseguir reembolsos,get_refund,BLMQ
+bx-03140,es,ayúdame a reclamar que me devuelvan el puñetero dinero,get_refund,BLMW
+bx-03143,es,ayuda para pedir compensaciones,get_refund,BLM
+bx-03166,es,he pagadoo 70 € por un artículo quiero ayuda para conseguir un reembolso,get_refund,BCLMQZ
+bx-03169,es,No sé cómo puedo recibir reembolsos del dinero,get_refund,BLM
+bx-03171,es,¿Se pueden pedir reembolsos del dinero?,get_refund,BILM
+bx-03181,es,pidiendo reembolso del dinero,get_refund,BKL
+bx-03182,es,No sé qué tengo que hacer para recuperar mi dinero,get_refund,BEL
+bx-03193,es,ayuda para conseguir un reembolso,get_refund,BL
+bx-03194,es,No sé cómo podría pedir unos putos reembolsos,get_refund,BELMPW
+bx-03200,es,No sé cómo reclamar la devolución de mi dinero,get_refund,BL
+bx-03207,es,¿Dónde puedo recibir un reembolso de mi dinero?,get_refund,BIL
+bx-03219,es,me ayudas a pedir un reembolso de mi dinero,get_refund,BILQ
+bx-03227,es,Necesito ayuda para recibir la devolución del dinero,get_refund,BLM
+bx-03244,es,reembolsando 292 euros,get_refund,BKLMZ
+bx-03248,es,¿Me puedes ayudar a conseguir la devolución de mi dinero?,get_refund,BIL
+bx-03252,es,me ayudass a conseguir una compensación,get_refund,BILQZ
+bx-03253,es,necesito ayuda para conseguir reembolsosdel dinero,get_refund,BLMQZ
+bx-03260,es,no sé qué tengo que hacer para recuperar mi dinero,get_refund,BEQ
+bx-03268,es,¿Dónde consigo reembolsos de mi dinero?,get_refund,BILM
+bx-03274,es,como consigo un reembolso del dinero,get_refund,BILQ
+bx-03278,es,consiguiendo reembolso del dinero,get_refund,BK
+bx-03283,es,no se como pedir compensaciones económicas,get_refund,BLMQ
+bx-03291,es,No sé cómo reclamar la devolución de mi dinero,get_refund,BLM
+bx-03293,es,se puede pedir un reembolos de mi dinero,get_refund,BILQZ
+bx-03296,es,¿Cómo recibo reembolsos de mi dinerro?,get_refund,BILMZ
+bx-03297,es,¿Cómo puedo conseguir reembolsos de mi dinero?,get_refund,BILM
+bx-03311,es,No sé cómo puedo informar de problemas con los pagos,payment_issue,BLM
+bx-03319,es,¿Cómo informo de una incidencia con los pagos online?,payment_issue,BILM
+bx-03321,es,¿Se puede informar de errores con los pagos?,payment_issue,BILM
+bx-03323,es,Necesito ayuda para informar de incidencias con los pagos online,payment_issue,BLM
+bx-03336,es,Quiero ayuda para avisar de problemas con los pagos online,payment_issue,BLM
+bx-03346,es,me ayudas a informar de un problema con el pago,payment_issue,BILQ
+bx-03350,es,ayuda para resolver un problema con el pago online,payment_issue,BL
+bx-03357,es,como puedo informar de un problema con el pago,payment_issue,BILQ
+bx-03365,es,ayúdame a avisar de problemas con los pagos online,payment_issue,BLM
+bx-03366,es,quiero ayuda para informar de unos puñeteros problemas con los pagos,payment_issue,BLMQW
+bx-03367,es,problemas con los pagos online,payment_issue,BKLM
+bx-03372,es,"No puedo hacer una transferencia, ayuda para informar de un error en el pago",payment_issue,BCL
+bx-03377,es,necesito ayuda para informar de incidencias con los pagos online,payment_issue,BLMQ
+bx-03396,es,me han rechazado la tarjeta ayuda para informar dee una incidencia con el pago,payment_issue,BCLQZ
+bx-03402,es,necesito ayuda para informar de errores con los pagos online,payment_issue,BLMQ
+bx-03406,es,Quiero ayuda para avisar de problemas con los pagos,payment_issue,BLM
+bx-03410,es,¿Me puedes ayudar a avisar de una incidencia con el pago?,payment_issue,BIL
+bx-03411,es,necesito ayuda para informar de un problema con el pago,payment_issue,BLQ
+bx-03420,es,ayúdame a avisar de errores con los pagos,payment_issue,BLM
+bx-03421,es,ayúdame a informarde errores con el pago online,payment_issue,BLMZ
+bx-03426,es,Necesito avisar de problemas con el pago,payment_issue,BLM
+bx-03434,es,me ayudas a informar de un problema con el pago,payment_issue,BILQ
+bx-03455,es,me ayudas a resolver un problema con el pago,payment_issue,BILQ
+bx-03456,es,ayuda para resolver un problema con el pago online,payment_issue,BL
+bx-03458,es,quiero ayuda para informar de errores con los pagos,payment_issue,BLMQ
+bx-03462,es,no se como avisar de prbolemas con los pagos,payment_issue,BLMQZ
+bx-03466,es,ayuda para informar de un problema con los pagos online,payment_issue,BLM
+bx-03468,es,no se como puedo avisar de un error con el pago online,payment_issue,BLQ
+bx-03481,es,no sé qué hacer paraa informar de problemas con el pago,payment_issue,BELMQZ
+bx-03496,es,Tengo que informar de una puñetera incidencia con el pago,payment_issue,BLW
+bx-03509,es,¿Dónde puedo avisar de problemas con el pago?,payment_issue,BILM
+bx-03525,es,necesito ayuda para informar de un error en el pago,payment_issue,BLQ
+bx-03548,es,quiero ayuda para avisar de errores con el pago,payment_issue,BLMQ
+bx-03551,es,me ayudas a avisar de un error con el pago online,payment_issue,BILQ
+bx-03553,es,ayúdame a avisar de incidencias con los pagos online,payment_issue,BLM
+bx-03557,es,quiero ayuda para informar de prbolemas con el pago,payment_issue,BLMQZ
+bx-03560,es,Necesito ayuda para informar de incidencias con el pago,payment_issue,BLM
+bx-03568,es,tengo que avisar de una inicdencia con el pago online,payment_issue,BLQZ
+bx-03574,es,Quiero ayuda para informar de problemas con el pago,payment_issue,BLM
+bx-03582,es,ayúdame a resolver un problema con el pago,payment_issue,BL
+bx-03585,es,Quiero informar de problemas con el pago,payment_issue,BLM
+bx-03589,es,necesito ayuda para resolver un problema con los  pagos,payment_issue,BLMQZ
+bx-03596,es,¿Cómo informo de problemas con el pago?,payment_issue,BILM
+bx-03597,es,¿Me puedes ayudar a resolver errores con los pagos?,payment_issue,BILM
+bx-03598,es,no sé qé hacer para informar de un problema con el pago,payment_issue,BELQZ
+bx-03603,es,que tengo que hacer para ver el estado de la compra MX443254,track_order,BILQ
+bx-03605,es,donde veo el estado del pedido MX576786,track_order,BILQ
+bx-03610,es,ayuda para localizar la compra MX391773,track_order,BL
+bx-03618,es,ver la fecha prevista de entrega de la compra MX120324,track_order,BLQ
+bx-03620,es,dode consulto el estado actual del pedido MX665621,track_order,BILQZ
+bx-03621,es,ayuda para consultar la fecha prevista de entrega de la compra MX154615,track_order,BL
+bx-03622,es,se puede consultar la fecha prevista de entrega dle pedido MX466960,track_order,BILQZ
+bx-03627,es,ayuda para consultar el estado actual de la compra MX783414,track_order,BL
+bx-03637,es,tengo que ver el estado actual del pedido MX350132 necesito ayuda,track_order,BCLQ
+bx-03645,es,No puedo consultar la fecha prevista de entrega del peddio MX833442,track_order,BNZ
+bx-03650,es,donde veo cuándo llega el pedido MX275939,track_order,BILQ
+bx-03651,es,fecha prevista de entrega de la compra MX735324,track_order,BKLQ
+bx-03654,es,necesito auyda para ver la fecha prevista de entrega del pedido MX853252,track_order,BLQZ
+bx-03655,es,"Tengo que localizar el pedido MX220096, ¿me ayudáis?",track_order,BCIL
+bx-03663,es,necesito ayuda para ver cuándo llega la compra MX427110,track_order,BLQ
+bx-03669,es,tengo que consultar la fecha prevista de entrega del pedido MX307963 cmo lo hago,track_order,BCILQZ
+bx-03676,es,viendo estado de la compra MX206851,track_order,BKL
+bx-03678,es,seguimiento pedido MX910004,track_order,BK
+bx-03683,es,me ayudas a consultar la fecha prevista de entrega de la compra MX944657,track_order,BILQ
+bx-03696,es,Tengo que consultar el estado de la compra MX778998,track_order,BL
+bx-03704,es,ayúdame a consultar cuándo llega la compra MX554582,track_order,BLQ
+bx-03705,es,ayuda para ver la fecha prevista de entrega de la compra MX479781,track_order,BLQ
+bx-03708,es,ayúdame a ver el estado de la compra MX582071,track_order,BL
+bx-03709,es,tengo que ver el estado de la compra MX841666 como lo hago,track_order,BCILQ
+bx-03717,es,¿Me puedes enseñar la fecha prevista de entrega del pedido MX745830?,track_order,BI
+bx-03719,es,quiero mirar el estado del pedido MX664315,track_order,BQ
+bx-03745,es,"Necesito ver la fecha prevista de entrega de la compra MX618317, ayúdame",track_order,BCL
+bx-03751,es,como puedo consultar el estado actual de la compra MX472060,track_order,BILQ
+bx-03753,es,ayuda para consultar la fecha prevista de entrega de la compra MX370902,track_order,BL
+bx-03758,es,¿Cómo veo el estado del pedido MX835244?,track_order,BIL
+bx-03801,es,ayuda para veer cuándo llega la compra MX836996,track_order,BLQZ
+bx-03806,es,quiero localizar la comrpa MX341736 me ayuda alguien,track_order,BCILQZ
+bx-03807,es,¿Cómo consulto el estado de la compra MX226516?,track_order,BIL
+bx-03810,es,¿Me puedes enseñar el estado actual del pedido MX430876?,track_order,BIL
+bx-03816,es,necesito ayuda para consultar el estado de la compra MX294143,track_order,BLQ
+bx-03821,es,Estoy intentando consultar el estado actual de la compra MX607719,track_order,BL
+bx-03835,es,"Tengo que consultar el estado de la compra MX478411, necesito ayuda",track_order,BCL
+bx-03846,es,consultar estdo compra MX680238,track_order,BKLZ
+bx-03849,es,No puedo ver el estado del pedido MX232413,track_order,BLN
+bx-03852,es,tengo que consultar el estado del pedido MX614723,track_order,BQ
+bx-03857,es,quiero consultar cuándo llega el pedido MX592198 como lo hago,track_order,BCIQ
+bx-03860,es,"Tengo que hacer el seguimiento de la compra MX457256, ¿cómo puedo hacerlo?",track_order,BCIL
+bx-03893,es,localizando compra MX647957,track_order,BKL
+bx-03896,es,quiero ayuda para ver el estdo del pedido MX564226,track_order,BLQZ
+bx-03897,es,como puedo ver el estado de la compra MX411797,track_order,BILQ
+bx-03900,es,Estoy esperando un reembolso de 640 euros,track_refund,BLQ
+bx-03901,es,Espero un reembolso de 1179 euros,track_refund,B
+bx-03906,es,ayúdame a ver si hay novedades sobre el reembolso,track_refund,BLM
+bx-03911,es,"Necesito ver si hay novedades sobre el reembolso, ayúdame",track_refund,BCLM
+bx-03914,es,Quiero ayuda para ver el estado actual de mi reembolso,track_refund,BL
+bx-03923,es,"Quiero consultar el puñetero estado del reembolso, ¿cómo lo hago?",track_refund,BCILW
+bx-03924,es,seguimiento del reembolso,track_refund,BK
+bx-03928,es,¿Dónde puedo consultar el estado actual de mi compensación?,track_refund,BIL
+bx-03934,es,Estoy esperando un reembolso de 440 €,track_refund,BLQ
+bx-03935,es,quiero ayuda para consultar el estado de la devolución del dinero,track_refund,BLQ
+bx-03948,es,Estoy esperando un reembolso de 1296 €,track_refund,B
+bx-03963,es,espero un reembolos de 181 euros,track_refund,BQZ
+bx-03964,es,"Espero un reembolso de 336 €, ¿lo habéis tramitado?",track_refund,BCL
+bx-03965,es,No sé cómo puedo consultar el estado de mi compensación,track_refund,BEL
+bx-03976,es,¿Qué tengo que hacer para ver el estado actual de mi compensación?,track_refund,BIL
+bx-03977,es,no se como podría hacer el seguimiento del reembolso,track_refund,BLPQ
+bx-03979,es,ayuda para consultar el estado de la devolución del dinero,track_refund,BL
+bx-03995,es,Estoy esperando un reembolsso de 20 €,track_refund,BLZ
+bx-04007,es,no puedo consultar si hay algo nuevo sobre el reembolso,track_refund,BELNQ
+bx-04008,es,Estoy esperando una devolución de 937 eurso,track_refund,BLZ
+bx-04015,es,Necesito saber si hay algo nuevo sobre la devolución del dinero,track_refund,BL
+bx-04032,es,"Tengo que consultar el estado de mi reembolso, ayúdame",track_refund,BCL
+bx-04037,es,Intento saber si hay algo nuevo sobre mi compensación,track_refund,BL
+bx-04060,es,quiero ayuda para ver el estado actual de mi reembolso,track_refund,BLQ
+bx-04067,es,Espero un reembolos de 160 €,track_refund,BZ
+bx-04071,es,no puedo consultar si hay algo nuevo sobre el reembolso,track_refund,BELNQ
+bx-04078,es,Necesito ayuda para ver el estado actual de la compensación,track_refund,BL
+bx-04082,es,¿Cómo sé si hay algo nuevo sobre mi compensación?,track_refund,BIL
+bx-04097,es,me ayudas a ver si hay novedades sobre mi reembolso,track_refund,BILMQ
+bx-04100,es,espero un reembolso de 1369 euros,track_refund,BLQ
+bx-04109,es,quiero ayuda para consultar el estado de la devolución del dinero,track_refund,BLQ
+bx-04120,es,Estoy intentando ver el estado actual de mi reembolso,track_refund,BLQ
+bx-04124,es,¿Me puedes ayudar a ver el estado actual de la compensación?,track_refund,BIL
+bx-04127,es,espero un reembolso de 1130 euros lo habéis tramitado,track_refund,BCILQ
+bx-04137,es,Espero una devolución de 1341 euros,track_refund,BL
+bx-04160,es,ayúdame a consultar si pasa algo con mi reembolso,track_refund,B
+bx-04161,es,Estoy esperando un reembolos de 354 €,track_refund,BLZ
+bx-04163,es,Necesito ayuda para consultar el estado de mi compensación,track_refund,BL
+bx-04171,es,Estoy esperando una compensación de  1180 €,track_refund,BLZ
+bx-04177,es,necesito ayuda para consultar si hay novedades sobre la devolución del dinero,track_refund,BLMQ
+bx-04178,es,Estoy esperando una compensación de 974 eurso,track_refund,BLZ
+bx-04184,es,no se que tengo que hacer para hacer el seguimiento de la devolución del dinero,track_refund,BLQ
+bx-04195,es,¿Me puedes ayudar a consultar si hay novedades sobre mi reembolso?,track_refund,BILM
+bx-04196,es,necesito ayuda para consultar el estado actual de mi reembolso,track_refund,BLQ
+bx-04198,es,Necesito ver si hay novedades sobre el reembolso,track_refund,BLM
