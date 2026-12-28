@@ -1,0 +1,20 @@
+                         precision    recall  f1-score   support
+
+           cancel_order      0.909     1.000     0.952        10
+           change_order      0.471     0.800     0.593        10
+change_shipping_address      0.750     0.750     0.750        12
+  check_payment_methods      1.000     0.333     0.500        12
+    check_refund_policy      0.143     0.100     0.118        10
+              complaint      1.000     0.667     0.800        12
+    contact_human_agent      0.750     1.000     0.857        12
+       delivery_options      0.467     0.700     0.560        10
+        delivery_period      0.375     0.300     0.333        10
+            get_invoice      0.727     0.667     0.696        12
+             get_refund      0.444     0.400     0.421        10
+          payment_issue      1.000     0.100     0.182        10
+            track_order      0.368     0.700     0.483        10
+           track_refund      0.357     0.417     0.385        12
+
+               accuracy                          0.572       152
+              macro avg      0.626     0.567     0.545       152
+           weighted avg      0.637     0.572     0.554       152

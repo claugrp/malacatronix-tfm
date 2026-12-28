@@ -1,0 +1,15 @@
+,cancel_order,change_order,change_shipping_address,check_payment_methods,check_refund_policy,complaint,contact_human_agent,delivery_options,delivery_period,get_invoice,get_refund,payment_issue,track_order,track_refund
+cancel_order,89,0,0,0,0,0,0,0,0,0,0,0,1,0
+change_order,0,89,0,0,0,0,0,0,0,0,0,0,1,0
+change_shipping_address,0,0,90,0,0,0,0,0,0,0,0,0,0,0
+check_payment_methods,0,0,0,90,0,0,0,0,0,0,0,0,0,0
+check_refund_policy,0,0,0,0,90,0,0,0,0,0,0,0,0,0
+complaint,0,0,0,0,0,90,0,0,0,0,0,0,0,0
+contact_human_agent,0,0,0,0,0,0,90,0,0,0,0,0,0,0
+delivery_options,0,0,0,0,0,0,0,89,0,0,0,0,1,0
+delivery_period,0,0,0,0,0,0,0,0,90,0,0,0,0,0
+get_invoice,0,0,0,0,0,0,0,0,0,90,0,0,0,0
+get_refund,0,0,0,0,0,0,0,0,0,0,89,0,0,1
+payment_issue,0,0,0,0,0,0,0,0,0,0,0,90,0,0
+track_order,0,0,0,0,0,0,0,0,0,0,0,0,90,0
+track_refund,0,0,0,0,0,0,0,0,0,0,0,0,0,90

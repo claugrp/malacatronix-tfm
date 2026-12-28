@@ -14,7 +14,7 @@ Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atenci
 |---|---|---|
 | 1 | Requisitos, tienda ficticia, base de conocimiento ES/EN, bibliografía | Completada |
 | 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | Completada |
-| 3 | Entrenamiento y comparación de clasificadores | Pendiente |
+| 3 | Entrenamiento y comparación de clasificadores | En curso: TF-IDF completado |
 | 4 | RAG, backend (FastAPI), base de datos e interfaz web | Pendiente |
 | 5 | Evaluación técnica y pruebas con usuarios | Pendiente |
 | 6 | Memoria y defensa | Pendiente |
@@ -22,6 +22,7 @@ Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atenci
 ## Estructura
 
 ```
+results/             Métricas de cada modelo (ver results/README.md)
 data/
   catalogo/          Catálogo en CSV, fuente de verdad (un archivo por idioma)
   corpus/            Corpus de intenciones ES/EN y su división (ver data/corpus/README.md)
@@ -37,6 +38,7 @@ scripts/
   dividir_corpus.py         División train/val/test estratificada y por grupos
   verificar_traduccion.py   Comprueba que ES y EN tienen las mismas secciones y cifras
   preparar_urgencia.py      Valida el corpus de urgencia y lo divide en train/val/test
+  entrenar_tfidf.py         Modelo de referencia TF-IDF + regresión logística
 ```
 
 ## Uso de los scripts

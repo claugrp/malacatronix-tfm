@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        baja      0.365     1.000     0.535        46
+       media      0.000     0.000     0.000        56
+        alta      0.923     0.480     0.632        50
+
+    accuracy                          0.461       152
+   macro avg      0.429     0.493     0.389       152
+weighted avg      0.414     0.461     0.370       152
