@@ -1,0 +1,31 @@
+sku,nombre,categoria,marca,precio_eur,estado,stock,voluminoso,descripcion,especificaciones
+MOV-001,Nubra X5 128 GB,Mobile phones,Nubra,349.00,nuevo,en_stock,no,Mid-range mobile phone with an OLED screen and 5G.,"6.4-inch OLED screen|128 GB storage|8 GB RAM|4,500 mAh battery|33 W fast charging|5G"
+MOV-002,Nubra X5 Pro 256 GB,Mobile phones,Nubra,599.00,nuevo,pocas_unidades,no,High-end mobile phone with a 120 Hz screen and triple camera.,"6.7-inch OLED screen at 120 Hz|256 GB storage|12 GB RAM|5,000 mAh battery|Triple 50 MP camera|5G"
+MOV-003,Orvane A2 64 GB,Mobile phones,Orvane,149.00,nuevo,en_stock,no,Entry-level mobile phone with a long-lasting battery.,"6.5-inch LCD screen|64 GB storage|4 GB RAM|5,000 mAh battery|4G"
+MOV-004,Nubra X4 128 GB refurbished,Mobile phones,Nubra,219.00,reacondicionado,en_stock,no,Grade A refurbished mobile phone: no visible marks and a battery with at least 85 % of its original capacity.,"6.4-inch OLED screen|128 GB storage|8 GB RAM|4,300 mAh battery|5G"
+MOV-005,Orvane Fold 512 GB,Mobile phones,Orvane,1299.00,nuevo,sin_stock,no,Foldable mobile phone with a 7.6-inch inner screen.,"7.6-inch foldable inner screen|6.2-inch outer screen|512 GB storage|12 GB RAM|4,400 mAh battery|5G"
+POR-001,Velaro Book 14,Laptops,Velaro,649.00,nuevo,en_stock,no,Lightweight laptop for study and office work.,14-inch Full HD screen|8-core processor|16 GB RAM|512 GB SSD|Weight 1.4 kg|Windows 11
+POR-002,Velaro Book 16 Pro,Laptops,Velaro,1149.00,nuevo,en_stock,no,High-performance laptop for content creation.,16-inch 2.5K screen|12-core processor|32 GB RAM|1 TB SSD|8 GB dedicated graphics card|Windows 11
+POR-003,Tarsis Air 13,Laptops,Tarsis,899.00,nuevo,en_stock,no,Ultraportable laptop with long battery life.,13.3-inch screen|8-core processor|16 GB RAM|512 GB SSD|Weight 1.1 kg|Up to 15 hours of battery life
+POR-004,Tarsis Gamer 17,Laptops,Tarsis,1599.00,nuevo,pocas_unidades,no,Gaming laptop with a high refresh rate screen.,17.3-inch screen at 240 Hz|16-core processor|32 GB RAM|2 TB SSD|12 GB dedicated graphics card|Windows 11
+POR-005,Velaro Book 14 refurbished,Laptops,Velaro,449.00,reacondicionado,en_stock,no,Grade B refurbished laptop: small cosmetic marks on the casing that do not affect performance.,14-inch Full HD screen|8-core processor|16 GB RAM|512 GB SSD|Windows 11
+AUD-001,Sonarq Buds 2,Audio,Sonarq,79.00,nuevo,en_stock,no,Wireless earbuds with noise cancelling.,Active noise cancelling|6 hours of battery life (30 hours with the case)|IPX4 water resistance|Bluetooth 5.3
+AUD-002,Sonarq Over 700,Audio,Sonarq,249.00,nuevo,en_stock,no,Foldable over-ear headphones with noise cancelling.,Active noise cancelling|30 hours of battery life|Foldable|Bluetooth 5.3|Audio cable included
+AUD-003,Sonarq Mini,Audio,Sonarq,39.00,nuevo,en_stock,no,Water-resistant portable Bluetooth speaker.,10 W output|IP67 water and dust resistance|12 hours of battery life|Bluetooth 5.3
+AUD-004,Sonarq Bar 300,Audio,Sonarq,299.00,nuevo,en_stock,no,3.1 soundbar with wireless subwoofer.,3.1-channel system|Wireless subwoofer|HDMI eARC connection|Bluetooth|Optional wall mounting
+AUD-005,Sonarq Home,Audio,Sonarq,129.00,nuevo,pocas_unidades,no,Smart speaker with voice assistant.,Voice control|Wi-Fi and Bluetooth|360-degree sound|Multiroom compatible
+TV-001,Lumeria 43 4K,Televisions,Lumeria,329.00,nuevo,en_stock,no,43-inch 4K television with Smart TV.,43-inch screen|4K resolution|HDR10|Smart TV|3 HDMI ports
+TV-002,Lumeria 55 4K QLED,Televisions,Lumeria,549.00,nuevo,en_stock,si,55-inch 4K QLED television.,55-inch QLED screen|4K resolution|HDR10+|Smart TV|4 HDMI ports
+TV-003,Lumeria 65 4K QLED,Televisions,Lumeria,799.00,nuevo,en_stock,si,65-inch 4K QLED television.,65-inch QLED screen|4K resolution|HDR10+|120 Hz|Smart TV|4 HDMI ports
+TV-004,Lumeria 75 Mini LED,Televisions,Lumeria,1499.00,nuevo,pocas_unidades,si,75-inch 4K Mini LED television.,75-inch Mini LED screen|4K resolution|HDR10+|144 Hz|Smart TV|4 HDMI ports
+TV-005,Lumeria 32 HD,Televisions,Lumeria,179.00,nuevo,en_stock,no,32-inch HD television for a bedroom or kitchen.,32-inch screen|HD resolution|Smart TV|2 HDMI ports
+GAM-001,Ardent One 1 TB console,Gaming,Ardent,499.00,nuevo,en_stock,no,Home video game console with controller included.,1 TB storage|4K resolution|Disc drive|1 wireless controller included
+GAM-002,Ardent wireless controller,Gaming,Ardent,69.00,nuevo,en_stock,no,Wireless controller for the Ardent One console.,Rechargeable battery|Haptic feedback|USB-C connection
+GAM-003,Rutas de Ceniza video game for Ardent One,Gaming,Ardent,59.99,nuevo,en_stock,no,Adventure video game in a sealed physical edition.,Physical disc edition|Sealed|Text and voices in Spanish and English
+GAM-004,Tarsis Throne gaming chair,Gaming,Tarsis,229.00,nuevo,en_stock,si,Ergonomic reclining gaming chair. Delivered unassembled.,Backrest reclines up to 155 degrees|Lumbar and neck cushions|Maximum weight 130 kg|Delivered unassembled
+GAM-005,Ardent Store €50 gift card,Gaming,Ardent,50.00,digital,en_stock,no,Digital code for the Ardent console store. Sent by email with no delivery charge.,Digital code|Delivered by email|Cannot be returned once redeemed
+ACC-001,Velaro 65 W USB-C charger,Accessories,Velaro,34.99,nuevo,en_stock,no,Fast charger compatible with USB-C phones and laptops.,65 W output|Two USB-C ports|One USB-A port
+ACC-002,Silicone case for Nubra X5,Accessories,Nubra,19.99,nuevo,en_stock,no,Silicone case compatible with the Nubra X5.,Compatible with the Nubra X5 only (not the X5 Pro)|Silicone|Available in black
+ACC-003,Tarsis wireless mouse,Accessories,Tarsis,29.99,nuevo,en_stock,no,Quiet wireless mouse.,Bluetooth and USB receiver connection|Rechargeable battery|Silent click
+ACC-004,Velaro 1 TB external SSD,Accessories,Velaro,99.00,nuevo,en_stock,no,1 TB external SSD with USB-C connection.,"1 TB capacity|USB-C connection|Speeds of up to 1,000 MB/s"
+ACC-005,Lumeria wall mount up to 75 inches,Accessories,Lumeria,49.99,nuevo,en_stock,no,Tilting wall mount for televisions. Installation not included.,For 43- to 75-inch televisions|Tilting|Maximum weight 50 kg|Installation not included
