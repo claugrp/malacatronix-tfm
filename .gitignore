@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos y datos pesados (se generan o descargan, no se versionan)
+models/
+*.safetensors
+*.bin
+*.pt
+data/raw/
+chroma_db/
+
+# Base de datos de interacciones (puede contener conversaciones)
+*.sqlite
+*.db
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

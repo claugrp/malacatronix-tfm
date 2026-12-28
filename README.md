@@ -1,0 +1,56 @@
+# Malacatronix: asistente de atención al cliente bilingüe con clasificación de intenciones y RAG
+
+Trabajo Fin de Máster. Chatbot multilingüe (español e inglés) para la atención al cliente de una tienda online ficticia de electrónica, **Malacatronix**. Combina:
+
+- **Clasificación de intenciones y urgencia** entrenada sobre un corpus propio, comparando tres enfoques: TF-IDF con regresión logística, XLM-RoBERTa ajustado y un LLM sin entrenamiento específico (zero-shot).
+- **Generación aumentada por recuperación (RAG)**: las respuestas se basan en la documentación de la tienda, con un LLM de pesos abiertos ejecutado en local con Ollama.
+- **Evaluación**: métricas de clasificación por idioma, conjunto de preguntas de prueba con respuesta de referencia, LLM como juez y pruebas con usuarios (SUS).
+
+> Malacatronix, sus marcas, productos, precios y políticas son ficticios.
+
+## Estado
+
+| Fase | Contenido | Estado |
+|---|---|---|
+| 1 | Requisitos, tienda ficticia, base de conocimiento ES/EN, bibliografía | Completada |
+| 2 | Corpus bilingüe de entrenamiento (intenciones y urgencia) | Pendiente |
+| 3 | Entrenamiento y comparación de clasificadores | Pendiente |
+| 4 | RAG, backend (FastAPI), base de datos e interfaz web | Pendiente |
+| 5 | Evaluación técnica y pruebas con usuarios | Pendiente |
+| 6 | Memoria y defensa | Pendiente |
+
+## Estructura
+
+```
+data/
+  catalogo/          Catálogo en CSV, fuente de verdad (un archivo por idioma)
+  kb/es/, kb/en/     Base de conocimiento para el RAG (Markdown)
+docs/
+  bibliografia.md    Bibliografía en APA 7, organizada por apartados
+scripts/
+  generar_catalogo.py       Genera el catálogo en Markdown desde el CSV
+  verificar_traduccion.py   Comprueba que ES y EN tienen las mismas secciones y cifras
+```
+
+## Uso de los scripts
+
+Requieren Python 3.10 o superior y solo la librería estándar. Se ejecutan desde la raíz del repositorio:
+
+```bash
+# Regenerar el catálogo después de editar un CSV
+python scripts/generar_catalogo.py es data/catalogo/catalogo_es.csv data/kb/es/catalogo.md
+python scripts/generar_catalogo.py en data/catalogo/catalogo_en.csv data/kb/en/catalogue.md
+
+# Comprobar la coherencia entre idiomas después de cualquier cambio
+python scripts/verificar_traduccion.py
+```
+
+## Licencias
+
+- **Código** (`scripts/` y futuros módulos): MIT. Ver `LICENSE`.
+- **Base de conocimiento y catálogo** (`data/kb/`, `data/catalogo/`): contenido original del autor, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Corpus de entrenamiento** (fase 2): derivado del [Bitext Customer Support LLM Chatbot Training Dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset), se publicará bajo la misma licencia, [CDLA-Sharing-1.0](https://cdla.dev/sharing-1-0/), con atribución a Bitext e indicando las modificaciones.
+
+## Autor
+
+Claudio Grondona Pérez
